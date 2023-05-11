@@ -301,7 +301,7 @@
 |MEDIUM|[CVE-2021-4040](https://nvd.nist.gov/vuln/detail/CVE-2021-4040)|AMQ Broker: Malformed message can result in partial DoS (OOM)|org.apache.activemq:artemis-core-client|2.16.0|2.19.1|
 |MEDIUM|[CVE-2020-13947](https://nvd.nist.gov/vuln/detail/CVE-2020-13947)|An instance of a cross-site scripting vulnerability was identified to  ...|org.apache.activemq:artemis-server|2.16.0||
 |MEDIUM|[CVE-2022-35278](https://nvd.nist.gov/vuln/detail/CVE-2022-35278)|activemq-artemis: AMQ Broker web console HTML Injection|org.apache.activemq:artemis-server|2.16.0|2.24.0|
-|MEDIUM|[CVE-2022-45787](https://nvd.nist.gov/vuln/detail/CVE-2022-45787)|apache-james-mime4j: Temporary File Information Disclosure in MIME4J TempFileStorageProvider|org.apache.james:apache-mime4j|0.6|0.8.9|
+|MEDIUM|[CVE-2022-45787](https://nvd.nist.gov/vuln/detail/CVE-2022-45787)|Temporary File Information Disclosure in MIME4J TempFileStorageProvider|org.apache.james:apache-mime4j|0.6|0.8.9|
 |MEDIUM|[CVE-2021-30129](https://nvd.nist.gov/vuln/detail/CVE-2021-30129)|mina-sshd-core: Memory leak denial of service in Apache Mina SSHD Server|org.apache.sshd:sshd-core|2.4.0|2.7.0|
 |MEDIUM|[GHSA-jgvc-jfgh-rjvv](https://nvd.nist.gov/vuln/detail/GHSA-jgvc-jfgh-rjvv)|Chosen Ciphertext Attack in Jose4j|org.bitbucket.b_c:jose4j|0.7.2|0.9.3|
 |MEDIUM|[CVE-2021-20289](https://nvd.nist.gov/vuln/detail/CVE-2021-20289)|resteasy: Error message exposes endpoint class information|org.jboss.resteasy:resteasy-client|3.15.1.Final|3.11.5.Final, 3.15.2.Final, 4.5.10.Final, 4.7.0.Final|
@@ -410,4 +410,4 @@
 |UNKNOWN|[GHSA-m4fv-gm5m-4725](https://nvd.nist.gov/vuln/detail/GHSA-m4fv-gm5m-4725)|HTML Injection in Keycloak Admin REST API|org.keycloak:keycloak-services|15.0.2|20.0.5|
 |UNKNOWN|[GHSA-w354-2f3c-qvg9](https://nvd.nist.gov/vuln/detail/GHSA-w354-2f3c-qvg9)|Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')|org.keycloak:keycloak-services|15.0.2||
 ***
-Date: 2023-05-10
+Date: 2023-05-11
