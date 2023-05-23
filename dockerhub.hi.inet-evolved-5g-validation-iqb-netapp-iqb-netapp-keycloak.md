@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 20 |
 | HIGH | 78 |
-| MEDIUM | 217 |
+| MEDIUM | 219 |
 | LOW | 70 |
 | UNKNOWN | 6 |
 
@@ -34,15 +34,15 @@
 |CRITICAL|[CVE-2022-45047](https://nvd.nist.gov/vuln/detail/CVE-2022-45047)|Java unsafe deserialization vulnerability|org.apache.sshd:sshd-common|2.4.0|2.9.2|
 |CRITICAL|[CVE-2022-1245](https://nvd.nist.gov/vuln/detail/CVE-2022-1245)|keycloak: Privilege escalation vulnerability on Token Exchange|org.keycloak:keycloak-saml-core-public|15.0.2|18.0.0|
 |CRITICAL|[CVE-2022-1245](https://nvd.nist.gov/vuln/detail/CVE-2022-1245)|keycloak: Privilege escalation vulnerability on Token Exchange|org.keycloak:keycloak-services|15.0.2|18.0.0|
-|CRITICAL|[CVE-2022-0839](https://nvd.nist.gov/vuln/detail/CVE-2022-0839)|liquibase: Improper Restriction of XML External Entity|org.liquibase:liquibase-core|3.5.5|4.8.0|
+|CRITICAL|[CVE-2022-0839](https://nvd.nist.gov/vuln/detail/CVE-2022-0839)|Improper Restriction of XML External Entity|org.liquibase:liquibase-core|3.5.5|4.8.0|
 |CRITICAL|[CVE-2022-21724](https://nvd.nist.gov/vuln/detail/CVE-2022-21724)|jdbc-postgresql: Unchecked Class Instantiation when providing Plugin Classes|org.postgresql:postgresql|42.2.5|42.2.25, 42.3.2|
 |CRITICAL|[CVE-2022-26520](https://nvd.nist.gov/vuln/detail/CVE-2022-26520)|postgresql-jdbc: Arbitrary File Write Vulnerability|org.postgresql:postgresql|42.2.5|42.3.3|
 |CRITICAL|[CVE-2022-1471](https://nvd.nist.gov/vuln/detail/CVE-2022-1471)|Constructor Deserialization Remote Code Execution|org.yaml:snakeyaml|1.26|2.0|
 |HIGH|[CVE-2022-26691](https://nvd.nist.gov/vuln/detail/CVE-2022-26691)|cups: authorization bypass when using "local" authorization|cups-libs|1:2.2.6-40.el8|1:2.2.6-45.el8_6.2|
 |HIGH|[CVE-2022-24407](https://nvd.nist.gov/vuln/detail/CVE-2022-24407)|cyrus-sasl: failure to properly escape SQL input allows an attacker to execute arbitrary SQL command|cyrus-sasl-lib|2.1.27-5.el8|2.1.27-6.el8_5|
-|HIGH|[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)|expat: Malformed 2- and 3-byte UTF-8 sequences can lead to arbitrary code execution|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|HIGH|[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)|expat: Namespace-separator characters in "xmlns[:prefix]" attribute values can lead to arbitrary cod|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|HIGH|[CVE-2022-25315](https://nvd.nist.gov/vuln/detail/CVE-2022-25315)|expat: Integer overflow in storeRawNames()|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|HIGH|[CVE-2022-25235](https://nvd.nist.gov/vuln/detail/CVE-2022-25235)|Malformed 2- and 3-byte UTF-8 sequences can lead to arbitrary code execution|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|HIGH|[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)|prefix]" attribute values can lead to arbitrary code execution|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|HIGH|[CVE-2022-25315](https://nvd.nist.gov/vuln/detail/CVE-2022-25315)|Integer overflow in storeRawNames()|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|a use-after-free in the doContent function in xmlparse.c|expat|2.2.5-4.el8|2.2.5-8.el8_6.3|
 |HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|gzip: arbitrary-file-write vulnerability|gzip|1.9-12.el8|1.9-13.el8_5|
 |HIGH|[CVE-2022-21476](https://nvd.nist.gov/vuln/detail/CVE-2022-21476)|OpenJDK: Defective secure validation in Apache Santuario (Libraries, 8278008)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
@@ -98,7 +98,7 @@
 |HIGH|[CVE-2022-46363](https://nvd.nist.gov/vuln/detail/CVE-2022-46363)|Apache CXF: directory listing / code exfiltration|org.apache.cxf:cxf-core|3.3.10|3.4.10, 3.5.5|
 |HIGH|[CVE-2021-40690](https://nvd.nist.gov/vuln/detail/CVE-2021-40690)|xml-security: XPath Transform abuse allows for information disclosure|org.apache.santuario:xmlsec|2.1.6|2.1.7, 2.2.3|
 |HIGH|[CVE-2020-13949](https://nvd.nist.gov/vuln/detail/CVE-2020-13949)|libthrift: potential DoS when processing untrusted payloads|org.apache.thrift:libthrift|0.13.0|0.14.0|
-|HIGH|[CVE-2022-40149](https://nvd.nist.gov/vuln/detail/CVE-2022-40149)|jettison: parser crash by stackoverflow|org.codehaus.jettison:jettison|1.4.0||
+|HIGH|[CVE-2022-40149](https://nvd.nist.gov/vuln/detail/CVE-2022-40149)|parser crash by stackoverflow|org.codehaus.jettison:jettison|1.4.0||
 |HIGH|[CVE-2022-40150](https://nvd.nist.gov/vuln/detail/CVE-2022-40150)|memory exhaustion via user-supplied XML or JSON data|org.codehaus.jettison:jettison|1.4.0||
 |HIGH|[CVE-2022-45685](https://nvd.nist.gov/vuln/detail/CVE-2022-45685)|A stack overflow in Jettison before v1.5.2 allows attackers to cause a ...|org.codehaus.jettison:jettison|1.4.0|1.5.2|
 |HIGH|[CVE-2022-45693](https://nvd.nist.gov/vuln/detail/CVE-2022-45693)|jettison:  If the value in map is the map's self, the new new JSONObject(map) cause StackOverflowErr|org.codehaus.jettison:jettison|1.4.0|1.5.2|
@@ -125,23 +125,24 @@
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|curl|7.61.1-22.el8|7.61.1-22.el8_6.4|
 |MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|curl|7.61.1-22.el8|7.61.1-22.el8_6.4|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|curl|7.61.1-22.el8|7.61.1-25.el8_7.3|
-|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|curl|7.61.1-22.el8||
+|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|curl|7.61.1-22.el8|7.61.1-30.el8_8.2|
 |MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|curl|7.61.1-22.el8||
+|MEDIUM|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|curl|7.61.1-22.el8||
 |MEDIUM|[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)|dbus: dbus-daemon crashes when receiving message with incorrectly nested parentheses and curly brack|dbus-libs|1:1.12.8-14.el8|1:1.12.8-23.el8_7.1|
 |MEDIUM|[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)|dbus: dbus-daemon can be crashed by messages with array length inconsistent with element type|dbus-libs|1:1.12.8-14.el8|1:1.12.8-23.el8_7.1|
 |MEDIUM|[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)|dbus: `_dbus_marshal_byteswap` doesn't process fds in messages with "foreign" endianness correctly|dbus-libs|1:1.12.8-14.el8|1:1.12.8-23.el8_7.1|
-|MEDIUM|[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)|expat: Large number of prefixed XML attributes on a single tag can crash libexpat|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)|expat: Integer overflow in doProlog in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)|expat: Integer overflow in addBinding in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)|expat: Integer overflow in build_model in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)|expat: Integer overflow in defineAttribute in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)|expat: Integer overflow in lookup in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)|expat: Integer overflow in nextScaffoldPart in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)|expat: Integer overflow in storeAtts in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-23852](https://nvd.nist.gov/vuln/detail/CVE-2022-23852)|expat: Integer overflow in function XML_GetBuffer|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
-|MEDIUM|[CVE-2022-23990](https://nvd.nist.gov/vuln/detail/CVE-2022-23990)|expat: integer overflow in the doProlog function|expat|2.2.5-4.el8||
-|MEDIUM|[CVE-2022-25313](https://nvd.nist.gov/vuln/detail/CVE-2022-25313)|expat: Stack exhaustion in doctype parsing|expat|2.2.5-4.el8|2.2.5-8.el8_6.2|
-|MEDIUM|[CVE-2022-25314](https://nvd.nist.gov/vuln/detail/CVE-2022-25314)|expat: Integer overflow in copyString()|expat|2.2.5-4.el8|2.2.5-8.el8_6.2|
+|MEDIUM|[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)|Large number of prefixed XML attributes on a single tag can crash libexpat|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)|Integer overflow in doProlog in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)|Integer overflow in addBinding in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-22823](https://nvd.nist.gov/vuln/detail/CVE-2022-22823)|Integer overflow in build_model in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-22824](https://nvd.nist.gov/vuln/detail/CVE-2022-22824)|Integer overflow in defineAttribute in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-22825](https://nvd.nist.gov/vuln/detail/CVE-2022-22825)|Integer overflow in lookup in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-22826](https://nvd.nist.gov/vuln/detail/CVE-2022-22826)|Integer overflow in nextScaffoldPart in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-22827](https://nvd.nist.gov/vuln/detail/CVE-2022-22827)|Integer overflow in storeAtts in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-23852](https://nvd.nist.gov/vuln/detail/CVE-2022-23852)|Integer overflow in function XML_GetBuffer|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
+|MEDIUM|[CVE-2022-23990](https://nvd.nist.gov/vuln/detail/CVE-2022-23990)|integer overflow in the doProlog function|expat|2.2.5-4.el8||
+|MEDIUM|[CVE-2022-25313](https://nvd.nist.gov/vuln/detail/CVE-2022-25313)|Stack exhaustion in doctype parsing|expat|2.2.5-4.el8|2.2.5-8.el8_6.2|
+|MEDIUM|[CVE-2022-25314](https://nvd.nist.gov/vuln/detail/CVE-2022-25314)|Integer overflow in copyString()|expat|2.2.5-4.el8|2.2.5-8.el8_6.2|
 |MEDIUM|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|expat: use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCre|expat|2.2.5-4.el8|2.2.5-10.el8_7.1|
 |MEDIUM|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
 |MEDIUM|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segmentation violation via FNT_Size_Request|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
@@ -178,7 +179,7 @@
 |MEDIUM|[CVE-2022-21360](https://nvd.nist.gov/vuln/detail/CVE-2022-21360)|OpenJDK: Excessive memory allocation in BMPImageReader (ImageIO, 8273756)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.14.0.9-2.el8_5|
 |MEDIUM|[CVE-2022-21365](https://nvd.nist.gov/vuln/detail/CVE-2022-21365)|OpenJDK: Integer overflow in BMPImageReader (ImageIO, 8273838)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.14.0.9-2.el8_5|
 |MEDIUM|[CVE-2022-21366](https://nvd.nist.gov/vuln/detail/CVE-2022-21366)|OpenJDK: Excessive memory allocation in TIFF*Decompressor (ImageIO, 8274096)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.14.0.9-2.el8_5|
-|MEDIUM|[CVE-2022-21426](https://nvd.nist.gov/vuln/detail/CVE-2022-21426)|OpenJDK: Unbounded memory allocation when compiling crafted XPath expressions (JAXP, 8270504)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
+|MEDIUM|[CVE-2022-21426](https://nvd.nist.gov/vuln/detail/CVE-2022-21426)|Unbounded memory allocation when compiling crafted XPath expressions (JAXP, 8270504)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
 |MEDIUM|[CVE-2022-21434](https://nvd.nist.gov/vuln/detail/CVE-2022-21434)|OpenJDK: Improper object-to-string conversion in AnnotationInvocationHandler (Libraries, 8277672)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
 |MEDIUM|[CVE-2022-21443](https://nvd.nist.gov/vuln/detail/CVE-2022-21443)|OpenJDK: Missing check for negative ObjectIdentifier (Libraries, 8275151)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
 |MEDIUM|[CVE-2022-21496](https://nvd.nist.gov/vuln/detail/CVE-2022-21496)|OpenJDK: URI parsing inconsistencies (JNDI, 8278972)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
@@ -207,8 +208,9 @@
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.4|
 |MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.4|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|libcurl|7.61.1-22.el8|7.61.1-25.el8_7.3|
-|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|libcurl|7.61.1-22.el8||
+|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|libcurl|7.61.1-22.el8|7.61.1-30.el8_8.2|
 |MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|libcurl|7.61.1-22.el8||
+|MEDIUM|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|libcurl|7.61.1-22.el8||
 |MEDIUM|[CVE-2021-42694](https://nvd.nist.gov/vuln/detail/CVE-2021-42694)|Developer environment: Homoglyph characters can lead to trojan source attack|libgcc|8.5.0-4.el8_5||
 |MEDIUM|[CVE-2019-12904](https://nvd.nist.gov/vuln/detail/CVE-2019-12904)|Libgcrypt: physical addresses being available to other processes leads to a flush-and-reload side-ch|libgcrypt|1.8.5-6.el8||
 |MEDIUM|[CVE-2021-40528](https://nvd.nist.gov/vuln/detail/CVE-2021-40528)|libgcrypt: ElGamal implementation allows plaintext recovery|libgcrypt|1.8.5-6.el8|1.8.5-7.el8_6|
@@ -253,14 +255,14 @@
 |MEDIUM|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|pcre2: Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|pcre2|10.32-2.el8|10.32-3.el8_6|
 |MEDIUM|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python: mailcap: findmatch() function does not sanitize the second argument|platform-python|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2020-10735](https://nvd.nist.gov/vuln/detail/CVE-2020-10735)|int() type in PyLong_FromString() does not limit amount of digits converting text to int leading to |platform-python|3.6.8-41.el8|3.6.8-48.el8_7.1|
-|MEDIUM|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|python: open redirection vulnerability in lib/http/server.py may lead to information disclosure|platform-python|3.6.8-41.el8|3.6.8-48.el8_7.1|
+|MEDIUM|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|platform-python|3.6.8-41.el8|3.6.8-48.el8_7.1|
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|platform-python|3.6.8-41.el8|3.6.8-45.el8|
 |MEDIUM|[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)|python: urllib.parse does not sanitize URLs containing ASCII newline and tabs|platform-python|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|CPU denial of service via inefficient IDNA decoder|platform-python|3.6.8-41.el8|3.6.8-48.el8_7.1|
 |MEDIUM|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|platform-python-setuptools|39.2.0-6.el8|39.2.0-6.el8_7.1|
 |MEDIUM|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python: mailcap: findmatch() function does not sanitize the second argument|python3-libs|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2020-10735](https://nvd.nist.gov/vuln/detail/CVE-2020-10735)|int() type in PyLong_FromString() does not limit amount of digits converting text to int leading to |python3-libs|3.6.8-41.el8|3.6.8-48.el8_7.1|
-|MEDIUM|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|python: open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3-libs|3.6.8-41.el8|3.6.8-48.el8_7.1|
+|MEDIUM|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3-libs|3.6.8-41.el8|3.6.8-48.el8_7.1|
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3-libs|3.6.8-41.el8|3.6.8-45.el8|
 |MEDIUM|[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)|python: urllib.parse does not sanitize URLs containing ASCII newline and tabs|python3-libs|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|CPU denial of service via inefficient IDNA decoder|python3-libs|3.6.8-41.el8|3.6.8-48.el8_7.1|
@@ -280,15 +282,15 @@
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|systemd-libs|239-51.el8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|systemd-libs|239-51.el8|239-68.el8_7.1|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|systemd-libs|239-51.el8|239-68.el8_7.4|
-|MEDIUM|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|systemd-libs|239-51.el8||
+|MEDIUM|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|privilege escalation via the less pager|systemd-libs|239-51.el8||
 |MEDIUM|[CVE-2005-2541](https://nvd.nist.gov/vuln/detail/CVE-2005-2541)|tar: does not properly warn the user when extracting setuid or setgid files|tar|2:1.30-5.el8||
 |MEDIUM|[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)|heap buffer overflow at from_header() in list.c via specially crafted checksum|tar|2:1.30-5.el8|2:1.30-6.el8_7.1|
 |MEDIUM|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib|1.2.11-17.el8|1.2.11-19.el8_6|
 |MEDIUM|[CVE-2021-22569](https://nvd.nist.gov/vuln/detail/CVE-2021-22569)|protobuf-java: potential DoS in the parsing procedure for binary data|com.google.protobuf:protobuf-java|3.12.2|3.16.1, 3.18.2, 3.19.2|
 |MEDIUM|[CVE-2018-20200](https://nvd.nist.gov/vuln/detail/CVE-2018-20200)|okhttp: certificate pinning bypass|com.squareup.okhttp3:okhttp|3.9.0|3.12.1|
 |MEDIUM|[CVE-2021-29425](https://nvd.nist.gov/vuln/detail/CVE-2021-29425)|apache-commons-io: Limited path traversal in Apache Commons IO 2.2 to 2.6|commons-io:commons-io|2.5|2.7|
-|MEDIUM|[CVE-2022-24823](https://nvd.nist.gov/vuln/detail/CVE-2022-24823)|netty: world readable temporary file containing sensitive data|io.netty:netty-all|4.1.63.Final|4.1.77.Final|
-|MEDIUM|[CVE-2022-24823](https://nvd.nist.gov/vuln/detail/CVE-2022-24823)|netty: world readable temporary file containing sensitive data|io.netty:netty-all|4.1.63.Final|4.1.77.Final|
+|MEDIUM|[CVE-2022-24823](https://nvd.nist.gov/vuln/detail/CVE-2022-24823)|world readable temporary file containing sensitive data|io.netty:netty-all|4.1.63.Final|4.1.77.Final|
+|MEDIUM|[CVE-2022-24823](https://nvd.nist.gov/vuln/detail/CVE-2022-24823)|world readable temporary file containing sensitive data|io.netty:netty-all|4.1.63.Final|4.1.77.Final|
 |MEDIUM|[CVE-2021-3597](https://nvd.nist.gov/vuln/detail/CVE-2021-3597)|undertow: HTTP2SourceChannel fails to write final frame under some circumstances may lead to DoS|io.undertow:undertow-core|2.2.5.Final|2.0.39.Final, 2.2.9.Final|
 |MEDIUM|[CVE-2021-3597](https://nvd.nist.gov/vuln/detail/CVE-2021-3597)|undertow: HTTP2SourceChannel fails to write final frame under some circumstances may lead to DoS|io.undertow:undertow-core|2.2.5.Final|2.0.39.Final, 2.2.9.Final|
 |MEDIUM|[CVE-2021-3629](https://nvd.nist.gov/vuln/detail/CVE-2021-3629)|undertow: potential security issue in flow control over HTTP/2 may lead to DOS|io.undertow:undertow-core|2.2.5.Final|2.0.40, 2.2.11|
@@ -307,7 +309,7 @@
 |MEDIUM|[CVE-2021-20289](https://nvd.nist.gov/vuln/detail/CVE-2021-20289)|resteasy: Error message exposes endpoint class information|org.jboss.resteasy:resteasy-client|3.15.1.Final|3.11.5.Final, 3.15.2.Final, 4.5.10.Final, 4.7.0.Final|
 |MEDIUM|[CVE-2020-25633](https://nvd.nist.gov/vuln/detail/CVE-2020-25633)|resteasy-client: potential sensitive information leakage in JAX-RS RESTEasy Client's WebApplicationE|org.jboss.resteasy:resteasy-client-microprofile|3.15.1.Final|4.5.7.Final|
 |MEDIUM|[CVE-2021-20289](https://nvd.nist.gov/vuln/detail/CVE-2021-20289)|resteasy: Error message exposes endpoint class information|org.jboss.resteasy:resteasy-jaxrs|3.15.1.Final|3.11.5.Final, 3.15.2.Final, 4.5.10.Final, 4.7.0.Final|
-|MEDIUM|[CVE-2022-36033](https://nvd.nist.gov/vuln/detail/CVE-2022-36033)|jsoup: The jsoup cleaner may incorrectly sanitize crafted XSS attempts if SafeList.preserveRelativeL|org.jsoup:jsoup|1.8.3|1.15.3|
+|MEDIUM|[CVE-2022-36033](https://nvd.nist.gov/vuln/detail/CVE-2022-36033)|The jsoup cleaner may incorrectly sanitize crafted XSS attempts if SafeList.preserveRelativeLinks is|org.jsoup:jsoup|1.8.3|1.15.3|
 |MEDIUM|[CVE-2021-20323](https://nvd.nist.gov/vuln/detail/CVE-2021-20323)|keycloak-services: POST based reflected Cross Site Scripting vulnerability|org.keycloak:keycloak-core|15.0.2|17.0.0|
 |MEDIUM|[CVE-2021-3754](https://nvd.nist.gov/vuln/detail/CVE-2021-3754)|keycloak: allows using email as username|org.keycloak:keycloak-core|15.0.2||
 |MEDIUM|[CVE-2021-3856](https://nvd.nist.gov/vuln/detail/CVE-2021-3856)|keycloak-services: ClassLoaderTheme and ClasspathThemeResourceProviderFactory allows reading any fil|org.keycloak:keycloak-core|15.0.2|15.1.0|
@@ -336,9 +338,9 @@
 |LOW|[CVE-2017-6519](https://nvd.nist.gov/vuln/detail/CVE-2017-6519)|avahi: Multicast DNS responds to unicast queries outside of local network|avahi-libs|0.7-20.el8||
 |LOW|[CVE-2019-12900](https://nvd.nist.gov/vuln/detail/CVE-2019-12900)|bzip2: out-of-bounds write in function BZ2_decompress|bzip2-libs|1.0.6-26.el8||
 |LOW|[CVE-2021-25317](https://nvd.nist.gov/vuln/detail/CVE-2021-25317)|cups: insecure permissions of /var/log/cups allows for symlink attacks|cups-libs|1:2.2.6-40.el8||
-|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|curl|7.61.1-22.el8||
-|LOW|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|curl|7.61.1-22.el8||
-|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|curl|7.61.1-22.el8||
+|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|curl|7.61.1-22.el8|7.61.1-30.el8|
+|LOW|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|curl|7.61.1-22.el8|7.61.1-30.el8|
+|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|curl|7.61.1-22.el8||
 |LOW|[CVE-2020-35512](https://nvd.nist.gov/vuln/detail/CVE-2020-35512)|dbus: users with the same numeric UID could lead to use-after-free and undefined behaviour|dbus-libs|1:1.12.8-14.el8||
 |LOW|[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)|file: stack-based buffer over-read in do_core_note in readelf.c|file-libs|5.33-20.el8||
 |LOW|[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)|file: out-of-bounds read in do_core_note in readelf.c|file-libs|5.33-20.el8||
@@ -351,16 +353,16 @@
 |LOW|[CVE-2022-21624](https://nvd.nist.gov/vuln/detail/CVE-2022-21624)|OpenJDK: insufficient randomization of JNDI DNS port numbers (JNDI, 8286910)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.17.0.8-2.el8_6|
 |LOW|[CVE-2022-3857](https://nvd.nist.gov/vuln/detail/CVE-2022-3857)|libpng: Null pointer dereference leads to segmentation fault|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5||
 |LOW|[CVE-2022-39399](https://nvd.nist.gov/vuln/detail/CVE-2022-39399)|OpenJDK: missing SNI caching in HTTP/2 (Networking, 8289366)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.17.0.8-2.el8_6|
-|LOW|[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)|OpenJDK: soundbank URL remote loading (Sound, 8293742)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.18.0.10-2.el8_7|
+|LOW|[CVE-2023-21843](https://nvd.nist.gov/vuln/detail/CVE-2023-21843)|soundbank URL remote loading (Sound, 8293742)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.18.0.10-2.el8_7|
 |LOW|[CVE-2023-21937](https://nvd.nist.gov/vuln/detail/CVE-2023-21937)|missing string checks for NULL characters (8296622)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |LOW|[CVE-2023-21938](https://nvd.nist.gov/vuln/detail/CVE-2023-21938)|incorrect handling of NULL characters in ProcessBuilder (8295304)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |LOW|[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)|missing check for slash characters in URI-to-path conversion (8298667)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |LOW|[CVE-2018-1000879](https://nvd.nist.gov/vuln/detail/CVE-2018-1000879)|libarchive: NULL pointer dereference in ACL parser resulting in a denial of service|libarchive|3.3.3-1.el8||
 |LOW|[CVE-2018-1000880](https://nvd.nist.gov/vuln/detail/CVE-2018-1000880)|libarchive: Improper input validation in WARC parser resulting in a denial of service|libarchive|3.3.3-1.el8||
-|LOW|[CVE-2022-36227](https://nvd.nist.gov/vuln/detail/CVE-2022-36227)|NULL pointer dereference in archive_write.c|libarchive|3.3.3-1.el8||
-|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl|7.61.1-22.el8||
-|LOW|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|libcurl|7.61.1-22.el8||
-|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl|7.61.1-22.el8||
+|LOW|[CVE-2022-36227](https://nvd.nist.gov/vuln/detail/CVE-2022-36227)|NULL pointer dereference in archive_write.c|libarchive|3.3.3-1.el8|3.3.3-5.el8|
+|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl|7.61.1-22.el8|7.61.1-30.el8|
+|LOW|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|libcurl|7.61.1-22.el8|7.61.1-30.el8|
+|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|libcurl|7.61.1-22.el8||
 |LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|libgcc|8.5.0-4.el8_5||
 |LOW|[CVE-2019-14250](https://nvd.nist.gov/vuln/detail/CVE-2019-14250)|binutils: integer overflow in simple-object-elf.c leads to a heap-based buffer overflow|libgcc|8.5.0-4.el8_5||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libgcc|8.5.0-4.el8_5||
@@ -410,4 +412,4 @@
 |UNKNOWN|[GHSA-m4fv-gm5m-4725](https://nvd.nist.gov/vuln/detail/GHSA-m4fv-gm5m-4725)|HTML Injection in Keycloak Admin REST API|org.keycloak:keycloak-services|15.0.2|20.0.5|
 |UNKNOWN|[GHSA-w354-2f3c-qvg9](https://nvd.nist.gov/vuln/detail/GHSA-w354-2f3c-qvg9)|Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')|org.keycloak:keycloak-services|15.0.2||
 ***
-Date: 2023-05-11
+Date: 2023-05-23
