@@ -8,8 +8,8 @@
 |---|---|
 | CRITICAL | 20 |
 | HIGH | 78 |
-| MEDIUM | 219 |
-| LOW | 70 |
+| MEDIUM | 215 |
+| LOW | 72 |
 | UNKNOWN | 6 |
 
 ***
@@ -18,11 +18,11 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
-|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|nss: Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss|3.67.0-6.el8_4|3.67.0-7.el8_5|
-|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|nss: Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-softokn|3.67.0-6.el8_4|3.67.0-7.el8_5|
-|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|nss: Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-softokn-freebl|3.67.0-6.el8_4|3.67.0-7.el8_5|
-|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|nss: Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-sysinit|3.67.0-6.el8_4|3.67.0-7.el8_5|
-|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|nss: Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-util|3.67.0-6.el8_4|3.67.0-7.el8_5|
+|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss|3.67.0-6.el8_4|3.67.0-7.el8_5|
+|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-softokn|3.67.0-6.el8_4|3.67.0-7.el8_5|
+|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-softokn-freebl|3.67.0-6.el8_4|3.67.0-7.el8_5|
+|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-sysinit|3.67.0-6.el8_4|3.67.0-7.el8_5|
+|CRITICAL|[CVE-2021-43527](https://nvd.nist.gov/vuln/detail/CVE-2021-43527)|Memory corruption in decodeECorDsaSignature with DSA signatures (and RSA-PSS)|nss-util|3.67.0-6.el8_4|3.67.0-7.el8_5|
 |CRITICAL|[CVE-2021-42575](https://nvd.nist.gov/vuln/detail/CVE-2021-42575)|owasp-java-html-sanitizer: improper policies enforcement may lead to remote code execution|com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer|20191001.1|20211018.1|
 |CRITICAL|[CVE-2021-23463](https://nvd.nist.gov/vuln/detail/CVE-2021-23463)|h2database: XXE injection vulnerability|com.h2database:h2|1.4.197|2.0.202|
 |CRITICAL|[CVE-2021-42392](https://nvd.nist.gov/vuln/detail/CVE-2021-42392)|h2: Remote Code Execution in Console|com.h2database:h2|1.4.197|2.0.206|
@@ -101,7 +101,7 @@
 |HIGH|[CVE-2022-40149](https://nvd.nist.gov/vuln/detail/CVE-2022-40149)|parser crash by stackoverflow|org.codehaus.jettison:jettison|1.4.0||
 |HIGH|[CVE-2022-40150](https://nvd.nist.gov/vuln/detail/CVE-2022-40150)|memory exhaustion via user-supplied XML or JSON data|org.codehaus.jettison:jettison|1.4.0||
 |HIGH|[CVE-2022-45685](https://nvd.nist.gov/vuln/detail/CVE-2022-45685)|A stack overflow in Jettison before v1.5.2 allows attackers to cause a ...|org.codehaus.jettison:jettison|1.4.0|1.5.2|
-|HIGH|[CVE-2022-45693](https://nvd.nist.gov/vuln/detail/CVE-2022-45693)|jettison:  If the value in map is the map's self, the new new JSONObject(map) cause StackOverflowErr|org.codehaus.jettison:jettison|1.4.0|1.5.2|
+|HIGH|[CVE-2022-45693](https://nvd.nist.gov/vuln/detail/CVE-2022-45693)|If the value in map is the map's self, the new new JSONObject(map) cause StackOverflowError which ma|org.codehaus.jettison:jettison|1.4.0|1.5.2|
 |HIGH|[CVE-2023-1436](https://nvd.nist.gov/vuln/detail/CVE-2023-1436)|Uncontrolled Recursion in JSONArray|org.codehaus.jettison:jettison|1.4.0|1.5.4|
 |HIGH|[CVE-2021-37714](https://nvd.nist.gov/vuln/detail/CVE-2021-37714)|jsoup: Crafted input may cause the jsoup HTML and XML parser to get stuck|org.jsoup:jsoup|1.8.3|1.14.2|
 |HIGH|[CVE-2021-3632](https://nvd.nist.gov/vuln/detail/CVE-2021-3632)|keycloak: Anyone can register a new device when there is no device registered for passwordless login|org.keycloak:keycloak-core|15.0.2|15.1.0|
@@ -147,7 +147,6 @@
 |MEDIUM|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
 |MEDIUM|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segmentation violation via FNT_Size_Request|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
 |MEDIUM|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation via FT_Request_Size|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
-|MEDIUM|[CVE-2023-2004](https://nvd.nist.gov/vuln/detail/CVE-2023-2004)|integer overflowin in tt_hvadvance_adjust() in src/truetype/ttgxvar.c|freetype|2.9.1-4.el8_3.1||
 |MEDIUM|[CVE-2021-3999](https://nvd.nist.gov/vuln/detail/CVE-2021-3999)|glibc: Off-by-one buffer overflow/underflow in getcwd()|glibc|2.28-164.el8|2.28-164.el8_5.3|
 |MEDIUM|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|glibc|2.28-164.el8|2.28-164.el8_5.3|
 |MEDIUM|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|glibc|2.28-164.el8|2.28-164.el8_5.3|
@@ -163,7 +162,7 @@
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg2|2.2.20-2.el8|2.2.20-3.el8_6|
 |MEDIUM|[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)|gnutls: Double free during gnutls_pkcs7_verify|gnutls|3.6.16-4.el8|3.6.16-5.el8_6|
 |MEDIUM|[CVE-2023-0361](https://nvd.nist.gov/vuln/detail/CVE-2023-0361)|timing side-channel in the TLS RSA key exchange code|gnutls|3.6.16-4.el8|3.6.16-6.el8_7|
-|MEDIUM|[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)|harfbuzz: allows attackers to trigger O(n^2) growth via consecutive marks|harfbuzz|1.7.5-3.el8||
+|MEDIUM|[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)|allows attackers to trigger O(n^2) growth via consecutive marks|harfbuzz|1.7.5-3.el8||
 |MEDIUM|[CVE-2022-21248](https://nvd.nist.gov/vuln/detail/CVE-2022-21248)|OpenJDK: Incomplete deserialization class filtering in ObjectInputStream (Serialization, 8264934)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.14.0.9-2.el8_5|
 |MEDIUM|[CVE-2022-21277](https://nvd.nist.gov/vuln/detail/CVE-2022-21277)|OpenJDK: Incorrect reading of TIFF files in TIFFNullDecompressor (ImageIO, 8270952)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.14.0.9-2.el8_5|
 |MEDIUM|[CVE-2022-21282](https://nvd.nist.gov/vuln/detail/CVE-2022-21282)|OpenJDK: Insufficient URI checks in the XSLT TransformerImpl (JAXP, 8270492)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.14.0.9-2.el8_5|
@@ -189,14 +188,12 @@
 |MEDIUM|[CVE-2022-21626](https://nvd.nist.gov/vuln/detail/CVE-2022-21626)|OpenJDK: excessive memory allocation in X.509 certificate parsing (Security, 8286533)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.17.0.8-2.el8_6|
 |MEDIUM|[CVE-2022-21628](https://nvd.nist.gov/vuln/detail/CVE-2022-21628)|OpenJDK: HttpServer no connection count limit (Lightweight HTTP Server, 8286918)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.17.0.8-2.el8_6|
 |MEDIUM|[CVE-2022-33068](https://nvd.nist.gov/vuln/detail/CVE-2022-33068)|harfbuzz: integer overflow in the component hb-ot-shape-fallback.cc|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5||
-|MEDIUM|[CVE-2023-2004](https://nvd.nist.gov/vuln/detail/CVE-2023-2004)|integer overflowin in tt_hvadvance_adjust() in src/truetype/ttgxvar.c|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5||
 |MEDIUM|[CVE-2023-21835](https://nvd.nist.gov/vuln/detail/CVE-2023-21835)|OpenJDK: handshake DoS attack against DTLS connections (JSSE, 8287411)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.18.0.10-2.el8_7|
 |MEDIUM|[CVE-2023-21939](https://nvd.nist.gov/vuln/detail/CVE-2023-21939)|Swing HTML parsing issue (8296832)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |MEDIUM|[CVE-2023-21954](https://nvd.nist.gov/vuln/detail/CVE-2023-21954)|incorrect enqueue of references in garbage collector (8298191)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |MEDIUM|[CVE-2023-21967](https://nvd.nist.gov/vuln/detail/CVE-2023-21967)|certificate validation issue in TLS session negotiation (8298310)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |MEDIUM|[CVE-2020-17049](https://nvd.nist.gov/vuln/detail/CVE-2020-17049)|delegation constrain bypass in S4U2Proxy|krb5-libs|1.18.2-14.el8||
 |MEDIUM|[CVE-2018-16435](https://nvd.nist.gov/vuln/detail/CVE-2018-16435)|lcms2: Integer overflow in AllocateDataSet() in cmscgats.c leading to heap-based buffer overflow|lcms2|2.9-2.el8||
-|MEDIUM|[CVE-2020-21674](https://nvd.nist.gov/vuln/detail/CVE-2020-21674)|libarchive: heap-based buffer overflow in archive_string_append_from_wcs function in archive_string.|libarchive|3.3.3-1.el8||
 |MEDIUM|[CVE-2021-23177](https://nvd.nist.gov/vuln/detail/CVE-2021-23177)|libarchive: extracting a symlink with ACLs modifies ACLs of target|libarchive|3.3.3-1.el8|3.3.3-3.el8_5|
 |MEDIUM|[CVE-2021-31566](https://nvd.nist.gov/vuln/detail/CVE-2021-31566)|libarchive: symbolic links incorrectly followed when changing modes, times, ACL and flags of a file |libarchive|3.3.3-1.el8|3.3.3-3.el8_5|
 |MEDIUM|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|libblkid|2.32.1-28.el8||
@@ -279,7 +276,6 @@
 |MEDIUM|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|sqlite: Out of bounds access during table rename|sqlite-libs|3.26.0-15.el8|3.26.0-16.el8_6|
 |MEDIUM|[CVE-2022-35737](https://nvd.nist.gov/vuln/detail/CVE-2022-35737)|sqlite: an array-bounds overflow if billions of bytes are used in a string argument to a C API|sqlite-libs|3.26.0-15.el8|3.26.0-17.el8_7|
 |MEDIUM|[CVE-2018-20839](https://nvd.nist.gov/vuln/detail/CVE-2018-20839)|systemd: mishandling of the current keyboard mode check leading to passwords being disclosed in clea|systemd-libs|239-51.el8||
-|MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|systemd-libs|239-51.el8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|systemd-libs|239-51.el8|239-68.el8_7.1|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|systemd-libs|239-51.el8|239-68.el8_7.4|
 |MEDIUM|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|privilege escalation via the less pager|systemd-libs|239-51.el8||
@@ -359,6 +355,7 @@
 |LOW|[CVE-2023-21968](https://nvd.nist.gov/vuln/detail/CVE-2023-21968)|missing check for slash characters in URI-to-path conversion (8298667)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |LOW|[CVE-2018-1000879](https://nvd.nist.gov/vuln/detail/CVE-2018-1000879)|libarchive: NULL pointer dereference in ACL parser resulting in a denial of service|libarchive|3.3.3-1.el8||
 |LOW|[CVE-2018-1000880](https://nvd.nist.gov/vuln/detail/CVE-2018-1000880)|libarchive: Improper input validation in WARC parser resulting in a denial of service|libarchive|3.3.3-1.el8||
+|LOW|[CVE-2020-21674](https://nvd.nist.gov/vuln/detail/CVE-2020-21674)|libarchive: heap-based buffer overflow in archive_string_append_from_wcs function in archive_string.|libarchive|3.3.3-1.el8||
 |LOW|[CVE-2022-36227](https://nvd.nist.gov/vuln/detail/CVE-2022-36227)|NULL pointer dereference in archive_write.c|libarchive|3.3.3-1.el8|3.3.3-5.el8|
 |LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl|7.61.1-22.el8|7.61.1-30.el8|
 |LOW|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|libcurl|7.61.1-22.el8|7.61.1-30.el8|
@@ -400,6 +397,7 @@
 |LOW|[CVE-2019-9936](https://nvd.nist.gov/vuln/detail/CVE-2019-9936)|sqlite: heap-based buffer over-read in function fts5HashEntrySort in sqlite3.c|sqlite-libs|3.26.0-15.el8||
 |LOW|[CVE-2019-9937](https://nvd.nist.gov/vuln/detail/CVE-2019-9937)|sqlite: null-pointer dereference in function fts5ChunkIterate in sqlite3.c|sqlite-libs|3.26.0-15.el8||
 |LOW|[CVE-2020-35525](https://nvd.nist.gov/vuln/detail/CVE-2020-35525)|sqlite: Null pointer derreference in src/select.c|sqlite-libs|3.26.0-15.el8|3.26.0-16.el8_6|
+|LOW|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|systemd-libs|239-51.el8||
 |LOW|[CVE-2019-9923](https://nvd.nist.gov/vuln/detail/CVE-2019-9923)|tar: null-pointer dereference in pax_decode_header in sparse.c|tar|2:1.30-5.el8||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|2:1.30-5.el8||
 |LOW|[CVE-2022-2256](https://nvd.nist.gov/vuln/detail/CVE-2022-2256)|keycloak: improper input validation permits script injection|org.keycloak:keycloak-core|15.0.2||
@@ -412,4 +410,4 @@
 |UNKNOWN|[GHSA-m4fv-gm5m-4725](https://nvd.nist.gov/vuln/detail/GHSA-m4fv-gm5m-4725)|HTML Injection in Keycloak Admin REST API|org.keycloak:keycloak-services|15.0.2|20.0.5|
 |UNKNOWN|[GHSA-w354-2f3c-qvg9](https://nvd.nist.gov/vuln/detail/GHSA-w354-2f3c-qvg9)|Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')|org.keycloak:keycloak-services|15.0.2||
 ***
-Date: 2023-05-23
+Date: 2023-05-25
