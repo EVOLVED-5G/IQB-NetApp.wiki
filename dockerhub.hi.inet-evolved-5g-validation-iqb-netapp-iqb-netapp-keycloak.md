@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 20 |
-| HIGH | 78 |
+| CRITICAL | 19 |
+| HIGH | 72 |
 | MEDIUM | 215 |
-| LOW | 72 |
-| UNKNOWN | 6 |
+| LOW | 74 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -33,7 +33,6 @@
 |CRITICAL|[CVE-2022-45047](https://nvd.nist.gov/vuln/detail/CVE-2022-45047)|Java unsafe deserialization vulnerability|org.apache.sshd:sshd-common|2.3.0|2.9.2|
 |CRITICAL|[CVE-2022-45047](https://nvd.nist.gov/vuln/detail/CVE-2022-45047)|Java unsafe deserialization vulnerability|org.apache.sshd:sshd-common|2.4.0|2.9.2|
 |CRITICAL|[CVE-2022-1245](https://nvd.nist.gov/vuln/detail/CVE-2022-1245)|keycloak: Privilege escalation vulnerability on Token Exchange|org.keycloak:keycloak-saml-core-public|15.0.2|18.0.0|
-|CRITICAL|[CVE-2022-1245](https://nvd.nist.gov/vuln/detail/CVE-2022-1245)|keycloak: Privilege escalation vulnerability on Token Exchange|org.keycloak:keycloak-services|15.0.2|18.0.0|
 |CRITICAL|[CVE-2022-0839](https://nvd.nist.gov/vuln/detail/CVE-2022-0839)|Improper Restriction of XML External Entity|org.liquibase:liquibase-core|3.5.5|4.8.0|
 |CRITICAL|[CVE-2022-21724](https://nvd.nist.gov/vuln/detail/CVE-2022-21724)|jdbc-postgresql: Unchecked Class Instantiation when providing Plugin Classes|org.postgresql:postgresql|42.2.5|42.2.25, 42.3.2|
 |CRITICAL|[CVE-2022-26520](https://nvd.nist.gov/vuln/detail/CVE-2022-26520)|postgresql-jdbc: Arbitrary File Write Vulnerability|org.postgresql:postgresql|42.2.5|42.3.3|
@@ -79,14 +78,9 @@
 |HIGH|[CVE-2022-40152](https://nvd.nist.gov/vuln/detail/CVE-2022-40152)|woodstox to serialise XML data was vulnerable to Denial of Service attacks|com.fasterxml.woodstox:woodstox-core|6.0.3|5.4.0, 6.4.0|
 |HIGH|[CVE-2022-25647](https://nvd.nist.gov/vuln/detail/CVE-2022-25647)|Deserialization of Untrusted Data in com.google.code.gson-gson|com.google.code.gson:gson|2.8.5|2.8.9|
 |HIGH|[CVE-2022-25647](https://nvd.nist.gov/vuln/detail/CVE-2022-25647)|Deserialization of Untrusted Data in com.google.code.gson-gson|com.google.code.gson:gson|2.8.6|2.8.9|
-|HIGH|[CVE-2022-3171](https://nvd.nist.gov/vuln/detail/CVE-2022-3171)|timeout in parser leads to DoS|com.google.protobuf:protobuf-java|3.12.2|3.16.3, 3.19.6, 3.20.3, 3.21.7|
 |HIGH|[CVE-2022-45868](https://nvd.nist.gov/vuln/detail/CVE-2022-45868)|The web-based admin console in H2 Database Engine through 2.1.214 can  ...|com.h2database:h2|1.4.197||
 |HIGH|[CVE-2022-41881](https://nvd.nist.gov/vuln/detail/CVE-2022-41881)|HAProxyMessageDecoder Stack Exhaustion DoS|io.netty:netty-all|4.1.63.Final|4.1.86|
 |HIGH|[CVE-2022-41881](https://nvd.nist.gov/vuln/detail/CVE-2022-41881)|HAProxyMessageDecoder Stack Exhaustion DoS|io.netty:netty-all|4.1.63.Final|4.1.86|
-|HIGH|[CVE-2021-3690](https://nvd.nist.gov/vuln/detail/CVE-2021-3690)|undertow: buffer leak on incoming websocket PONG message may lead to DoS|io.undertow:undertow-core|2.2.5.Final|2.0.40.Final, 2.2.10.Final|
-|HIGH|[CVE-2021-3690](https://nvd.nist.gov/vuln/detail/CVE-2021-3690)|undertow: buffer leak on incoming websocket PONG message may lead to DoS|io.undertow:undertow-core|2.2.5.Final|2.0.40.Final, 2.2.10.Final|
-|HIGH|[CVE-2021-3859](https://nvd.nist.gov/vuln/detail/CVE-2021-3859)|undertow: client side invocation timeout raised when calling over HTTP2|io.undertow:undertow-core|2.2.5.Final|2.2.15|
-|HIGH|[CVE-2021-3859](https://nvd.nist.gov/vuln/detail/CVE-2021-3859)|undertow: client side invocation timeout raised when calling over HTTP2|io.undertow:undertow-core|2.2.5.Final|2.2.15|
 |HIGH|[CVE-2022-1259](https://nvd.nist.gov/vuln/detail/CVE-2022-1259)|undertow: potential security issue in flow control over HTTP/2 may lead to DOS(incomplete fix for CV|io.undertow:undertow-core|2.2.5.Final||
 |HIGH|[CVE-2022-1259](https://nvd.nist.gov/vuln/detail/CVE-2022-1259)|undertow: potential security issue in flow control over HTTP/2 may lead to DOS(incomplete fix for CV|io.undertow:undertow-core|2.2.5.Final||
 |HIGH|[CVE-2022-1319](https://nvd.nist.gov/vuln/detail/CVE-2022-1319)|undertow: Double AJP response for 400 from EAP 7 results in CPING failures|io.undertow:undertow-core|2.2.5.Final|2.2.17|
@@ -105,7 +99,6 @@
 |HIGH|[CVE-2023-1436](https://nvd.nist.gov/vuln/detail/CVE-2023-1436)|Uncontrolled Recursion in JSONArray|org.codehaus.jettison:jettison|1.4.0|1.5.4|
 |HIGH|[CVE-2021-37714](https://nvd.nist.gov/vuln/detail/CVE-2021-37714)|jsoup: Crafted input may cause the jsoup HTML and XML parser to get stuck|org.jsoup:jsoup|1.8.3|1.14.2|
 |HIGH|[CVE-2021-3632](https://nvd.nist.gov/vuln/detail/CVE-2021-3632)|keycloak: Anyone can register a new device when there is no device registered for passwordless login|org.keycloak:keycloak-core|15.0.2|15.1.0|
-|HIGH|[CVE-2021-3827](https://nvd.nist.gov/vuln/detail/CVE-2021-3827)|keycloak-server-spi-private: ECP SAML binding bypasses authentication flows|org.keycloak:keycloak-saml-core|15.0.2|18.0.0|
 |HIGH|[CVE-2022-2668](https://nvd.nist.gov/vuln/detail/CVE-2022-2668)|keycloak: Uploading of SAML javascript protocol mapper scripts through the admin console|org.keycloak:keycloak-saml-core|15.0.2||
 |HIGH|[CVE-2021-3632](https://nvd.nist.gov/vuln/detail/CVE-2021-3632)|keycloak: Anyone can register a new device when there is no device registered for passwordless login|org.keycloak:keycloak-services|15.0.2|15.1.0|
 |HIGH|[CVE-2021-4133](https://nvd.nist.gov/vuln/detail/CVE-2021-4133)|Keycloak: Incorrect authorization allows unpriviledged users to create other users|org.keycloak:keycloak-services|15.0.2|15.1.1|
@@ -143,7 +136,7 @@
 |MEDIUM|[CVE-2022-23990](https://nvd.nist.gov/vuln/detail/CVE-2022-23990)|integer overflow in the doProlog function|expat|2.2.5-4.el8||
 |MEDIUM|[CVE-2022-25313](https://nvd.nist.gov/vuln/detail/CVE-2022-25313)|Stack exhaustion in doctype parsing|expat|2.2.5-4.el8|2.2.5-8.el8_6.2|
 |MEDIUM|[CVE-2022-25314](https://nvd.nist.gov/vuln/detail/CVE-2022-25314)|Integer overflow in copyString()|expat|2.2.5-4.el8|2.2.5-8.el8_6.2|
-|MEDIUM|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|expat: use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCre|expat|2.2.5-4.el8|2.2.5-10.el8_7.1|
+|MEDIUM|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCreate|expat|2.2.5-4.el8|2.2.5-10.el8_7.1|
 |MEDIUM|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
 |MEDIUM|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segmentation violation via FNT_Size_Request|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
 |MEDIUM|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation via FT_Request_Size|freetype|2.9.1-4.el8_3.1|2.9.1-9.el8|
@@ -197,6 +190,7 @@
 |MEDIUM|[CVE-2021-23177](https://nvd.nist.gov/vuln/detail/CVE-2021-23177)|libarchive: extracting a symlink with ACLs modifies ACLs of target|libarchive|3.3.3-1.el8|3.3.3-3.el8_5|
 |MEDIUM|[CVE-2021-31566](https://nvd.nist.gov/vuln/detail/CVE-2021-31566)|libarchive: symbolic links incorrectly followed when changing modes, times, ACL and flags of a file |libarchive|3.3.3-1.el8|3.3.3-3.el8_5|
 |MEDIUM|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|libblkid|2.32.1-28.el8||
+|MEDIUM|[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)|Integer Overflow in _libcap_strdup()|libcap|2.26-5.el8||
 |MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libcom_err|1.45.6-2.el8|1.45.6-5.el8|
 |MEDIUM|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.3|
@@ -226,8 +220,8 @@
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.7-9.el8_4.2|2.9.7-15.el8|
 |MEDIUM|[CVE-2022-23308](https://nvd.nist.gov/vuln/detail/CVE-2022-23308)|libxml2: Use-after-free of ID and IDREF attributes|libxml2|2.9.7-9.el8_4.2|2.9.7-12.el8_5|
 |MEDIUM|[CVE-2022-29824](https://nvd.nist.gov/vuln/detail/CVE-2022-29824)|libxml2: integer overflows in xmlBuf and xmlBuffer lead to out-of-bounds write|libxml2|2.9.7-9.el8_4.2|2.9.7-13.el8_6.1|
-|MEDIUM|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|libxml2: integer overflows with XML_PARSE_HUGE|libxml2|2.9.7-9.el8_4.2|2.9.7-15.el8_7.1|
-|MEDIUM|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|libxml2: dict corruption caused by entity reference cycles|libxml2|2.9.7-9.el8_4.2|2.9.7-15.el8_7.1|
+|MEDIUM|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|integer overflows with XML_PARSE_HUGE|libxml2|2.9.7-9.el8_4.2|2.9.7-15.el8_7.1|
+|MEDIUM|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|dict corruption caused by entity reference cycles|libxml2|2.9.7-9.el8_4.2|2.9.7-15.el8_7.1|
 |MEDIUM|[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)|NULL dereference in xmlSchemaFixupComplexType|libxml2|2.9.7-9.el8_4.2||
 |MEDIUM|[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)|Hashing of empty dict strings isn't deterministic|libxml2|2.9.7-9.el8_4.2||
 |MEDIUM|[CVE-2019-17543](https://nvd.nist.gov/vuln/detail/CVE-2019-17543)|lz4: heap-based buffer overflow in LZ4_write32|lz4-libs|1.8.3-3.el8_4||
@@ -282,7 +276,6 @@
 |MEDIUM|[CVE-2005-2541](https://nvd.nist.gov/vuln/detail/CVE-2005-2541)|tar: does not properly warn the user when extracting setuid or setgid files|tar|2:1.30-5.el8||
 |MEDIUM|[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)|heap buffer overflow at from_header() in list.c via specially crafted checksum|tar|2:1.30-5.el8|2:1.30-6.el8_7.1|
 |MEDIUM|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib|1.2.11-17.el8|1.2.11-19.el8_6|
-|MEDIUM|[CVE-2021-22569](https://nvd.nist.gov/vuln/detail/CVE-2021-22569)|protobuf-java: potential DoS in the parsing procedure for binary data|com.google.protobuf:protobuf-java|3.12.2|3.16.1, 3.18.2, 3.19.2|
 |MEDIUM|[CVE-2018-20200](https://nvd.nist.gov/vuln/detail/CVE-2018-20200)|okhttp: certificate pinning bypass|com.squareup.okhttp3:okhttp|3.9.0|3.12.1|
 |MEDIUM|[CVE-2021-29425](https://nvd.nist.gov/vuln/detail/CVE-2021-29425)|apache-commons-io: Limited path traversal in Apache Commons IO 2.2 to 2.6|commons-io:commons-io|2.5|2.7|
 |MEDIUM|[CVE-2022-24823](https://nvd.nist.gov/vuln/detail/CVE-2022-24823)|world readable temporary file containing sensitive data|io.netty:netty-all|4.1.63.Final|4.1.77.Final|
@@ -312,9 +305,9 @@
 |MEDIUM|[CVE-2022-0225](https://nvd.nist.gov/vuln/detail/CVE-2022-0225)|keycloak: Stored XSS in groups dropdown|org.keycloak:keycloak-core|15.0.2||
 |MEDIUM|[CVE-2022-1274](https://nvd.nist.gov/vuln/detail/CVE-2022-1274)|keycloak: HTML injection in execute-actions-email Admin REST API|org.keycloak:keycloak-core|15.0.2|20.0.5|
 |MEDIUM|[CVE-2022-1466](https://nvd.nist.gov/vuln/detail/CVE-2022-1466)|keycloak: Improper authorization for master realm|org.keycloak:keycloak-core|15.0.2|17.0.1|
-|MEDIUM|[CVE-2023-0091](https://nvd.nist.gov/vuln/detail/CVE-2023-0091)|keycloak: Client Registration endpoint does not check token revocation|org.keycloak:keycloak-core|15.0.2|20.0.3|
 |MEDIUM|[CVE-2023-0105](https://nvd.nist.gov/vuln/detail/CVE-2023-0105)|keycloak: impersonation and lockout possible through incorrect handling of email trust|org.keycloak:keycloak-core|15.0.2||
 |MEDIUM|[GHSA-755v-r4x4-qf7m](https://nvd.nist.gov/vuln/detail/GHSA-755v-r4x4-qf7m)|Stored Cross-Site Scripting (XSS) in Keycloak via groups dropdown|org.keycloak:keycloak-core|15.0.2|20.0.0|
+|MEDIUM|[CVE-2021-3827](https://nvd.nist.gov/vuln/detail/CVE-2021-3827)|keycloak-server-spi-private: ECP SAML binding bypasses authentication flows|org.keycloak:keycloak-saml-core|15.0.2|18.0.0|
 |MEDIUM|[CVE-2022-1466](https://nvd.nist.gov/vuln/detail/CVE-2022-1466)|keycloak: Improper authorization for master realm|org.keycloak:keycloak-saml-core-public|15.0.2|17.0.1|
 |MEDIUM|[CVE-2021-20323](https://nvd.nist.gov/vuln/detail/CVE-2021-20323)|keycloak-services: POST based reflected Cross Site Scripting vulnerability|org.keycloak:keycloak-services|15.0.2||
 |MEDIUM|[CVE-2021-3424](https://nvd.nist.gov/vuln/detail/CVE-2021-3424)|keycloak: Internationalized domain name (IDN) homograph attack to impersonate users|org.keycloak:keycloak-services|15.0.2|18.0.0|
@@ -340,10 +333,8 @@
 |LOW|[CVE-2020-35512](https://nvd.nist.gov/vuln/detail/CVE-2020-35512)|dbus: users with the same numeric UID could lead to use-after-free and undefined behaviour|dbus-libs|1:1.12.8-14.el8||
 |LOW|[CVE-2019-8905](https://nvd.nist.gov/vuln/detail/CVE-2019-8905)|file: stack-based buffer over-read in do_core_note in readelf.c|file-libs|5.33-20.el8||
 |LOW|[CVE-2019-8906](https://nvd.nist.gov/vuln/detail/CVE-2019-8906)|file: out-of-bounds read in do_core_note in readelf.c|file-libs|5.33-20.el8||
-|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|glib: DoS caused by handling a malicious text-form variant|glib2|2.56.4-156.el8||
-|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|glib: DoS caused by malicious serialised variant|glib2|2.56.4-156.el8||
 |LOW|[CVE-2021-43618](https://nvd.nist.gov/vuln/detail/CVE-2021-43618)|Integer overflow and resultant buffer overflow via crafted input|gmp|1:6.1.2-10.el8||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gnupg2|2.2.20-2.el8||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg2|2.2.20-2.el8||
 |LOW|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|GnuTLS: Null pointer dereference in MD_UPDATE|gnutls|3.6.16-4.el8||
 |LOW|[CVE-2022-21619](https://nvd.nist.gov/vuln/detail/CVE-2022-21619)|OpenJDK: improper handling of long NTLM client hostnames (Security, 8286526)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.17.0.8-2.el8_6|
 |LOW|[CVE-2022-21624](https://nvd.nist.gov/vuln/detail/CVE-2022-21624)|OpenJDK: insufficient randomization of JNDI DNS port numbers (JNDI, 8286910)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.17.0.8-2.el8_6|
@@ -357,6 +348,7 @@
 |LOW|[CVE-2018-1000880](https://nvd.nist.gov/vuln/detail/CVE-2018-1000880)|libarchive: Improper input validation in WARC parser resulting in a denial of service|libarchive|3.3.3-1.el8||
 |LOW|[CVE-2020-21674](https://nvd.nist.gov/vuln/detail/CVE-2020-21674)|libarchive: heap-based buffer overflow in archive_string_append_from_wcs function in archive_string.|libarchive|3.3.3-1.el8||
 |LOW|[CVE-2022-36227](https://nvd.nist.gov/vuln/detail/CVE-2022-36227)|NULL pointer dereference in archive_write.c|libarchive|3.3.3-1.el8|3.3.3-5.el8|
+|LOW|[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)|Memory Leak on pthread_create() Error|libcap|2.26-5.el8||
 |LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl|7.61.1-22.el8|7.61.1-30.el8|
 |LOW|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|libcurl|7.61.1-22.el8|7.61.1-30.el8|
 |LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|libcurl|7.61.1-22.el8||
@@ -383,6 +375,7 @@
 |LOW|[CVE-2020-12413](https://nvd.nist.gov/vuln/detail/CVE-2020-12413)|nss: Information exposure when DH secret are reused across multiple TLS connections|nss-softokn-freebl|3.67.0-6.el8_4||
 |LOW|[CVE-2020-12413](https://nvd.nist.gov/vuln/detail/CVE-2020-12413)|nss: Information exposure when DH secret are reused across multiple TLS connections|nss-sysinit|3.67.0-6.el8_4||
 |LOW|[CVE-2020-12413](https://nvd.nist.gov/vuln/detail/CVE-2020-12413)|nss: Information exposure when DH secret are reused across multiple TLS connections|nss-util|3.67.0-6.el8_4||
+|LOW|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|openldap|2.4.46-18.el8||
 |LOW|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1:1.1.1k-4.el8||
 |LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1:1.1.1k-4.el8||
 |LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1:1.1.1k-4.el8||
@@ -401,13 +394,10 @@
 |LOW|[CVE-2019-9923](https://nvd.nist.gov/vuln/detail/CVE-2019-9923)|tar: null-pointer dereference in pax_decode_header in sparse.c|tar|2:1.30-5.el8||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|2:1.30-5.el8||
 |LOW|[CVE-2022-2256](https://nvd.nist.gov/vuln/detail/CVE-2022-2256)|keycloak: improper input validation permits script injection|org.keycloak:keycloak-core|15.0.2||
+|LOW|[CVE-2023-0091](https://nvd.nist.gov/vuln/detail/CVE-2023-0091)|keycloak: Client Registration endpoint does not check token revocation|org.keycloak:keycloak-core|15.0.2|20.0.3|
+|LOW|[CVE-2023-1664](https://nvd.nist.gov/vuln/detail/CVE-2023-1664)|Untrusted Certificate Validation|org.keycloak:keycloak-core|15.0.2||
 |LOW|[GHSA-mwm4-5qwr-g9pf](https://nvd.nist.gov/vuln/detail/GHSA-mwm4-5qwr-g9pf)|Keycloak is vulnerable to IDN homograph attack|org.keycloak:keycloak-services|15.0.2|18.0.0|
 |LOW|[CVE-2021-3644](https://nvd.nist.gov/vuln/detail/CVE-2021-3644)|wildfly-core: Invalid Sensitivity Classification of Vault Expression|org.wildfly.core:wildfly-server|15.0.1.Final|16.0.1.Final, 17.0.0.Beta3|
 |UNKNOWN|[GHSA-h376-j262-vhq6](https://nvd.nist.gov/vuln/detail/GHSA-h376-j262-vhq6)|Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')|com.h2database:h2|1.4.197|2.0.206|
-|UNKNOWN|[GHSA-v436-q368-hvgg](https://nvd.nist.gov/vuln/detail/GHSA-v436-q368-hvgg)|Keycloak has lack of validation of access token on client registrations endpoint|org.keycloak:keycloak-core|15.0.2|20.0.3|
-|UNKNOWN|[GHSA-4pc7-vqv5-5r3v](https://nvd.nist.gov/vuln/detail/GHSA-4pc7-vqv5-5r3v)|ECP SAML binding bypasses authentication flows|org.keycloak:keycloak-saml-core|15.0.2|18.0.0|
-|UNKNOWN|[GHSA-9g98-5mj6-f9mv](https://nvd.nist.gov/vuln/detail/GHSA-9g98-5mj6-f9mv)|Keycloak vulnerable to user impersonation via stolen UUID code|org.keycloak:keycloak-services|15.0.2|21.0.1|
-|UNKNOWN|[GHSA-m4fv-gm5m-4725](https://nvd.nist.gov/vuln/detail/GHSA-m4fv-gm5m-4725)|HTML Injection in Keycloak Admin REST API|org.keycloak:keycloak-services|15.0.2|20.0.5|
-|UNKNOWN|[GHSA-w354-2f3c-qvg9](https://nvd.nist.gov/vuln/detail/GHSA-w354-2f3c-qvg9)|Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')|org.keycloak:keycloak-services|15.0.2||
 ***
-Date: 2023-05-25
+Date: 2023-05-29
