@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 19 |
 | HIGH | 72 |
-| MEDIUM | 215 |
+| MEDIUM | 216 |
 | LOW | 74 |
 | UNKNOWN | 1 |
 
@@ -189,6 +189,7 @@
 |MEDIUM|[CVE-2018-16435](https://nvd.nist.gov/vuln/detail/CVE-2018-16435)|lcms2: Integer overflow in AllocateDataSet() in cmscgats.c leading to heap-based buffer overflow|lcms2|2.9-2.el8||
 |MEDIUM|[CVE-2021-23177](https://nvd.nist.gov/vuln/detail/CVE-2021-23177)|libarchive: extracting a symlink with ACLs modifies ACLs of target|libarchive|3.3.3-1.el8|3.3.3-3.el8_5|
 |MEDIUM|[CVE-2021-31566](https://nvd.nist.gov/vuln/detail/CVE-2021-31566)|libarchive: symbolic links incorrectly followed when changing modes, times, ACL and flags of a file |libarchive|3.3.3-1.el8|3.3.3-3.el8_5|
+|MEDIUM|[CVE-2023-30571](https://nvd.nist.gov/vuln/detail/CVE-2023-30571)|Race condition in multi-threaded use of archive_write_disk_header() on posix based systems|libarchive|3.3.3-1.el8||
 |MEDIUM|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|libblkid|2.32.1-28.el8||
 |MEDIUM|[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)|Integer Overflow in _libcap_strdup()|libcap|2.26-5.el8||
 |MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libcom_err|1.45.6-2.el8|1.45.6-5.el8|
@@ -204,7 +205,7 @@
 |MEDIUM|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|libcurl|7.61.1-22.el8||
 |MEDIUM|[CVE-2021-42694](https://nvd.nist.gov/vuln/detail/CVE-2021-42694)|Developer environment: Homoglyph characters can lead to trojan source attack|libgcc|8.5.0-4.el8_5||
 |MEDIUM|[CVE-2019-12904](https://nvd.nist.gov/vuln/detail/CVE-2019-12904)|Libgcrypt: physical addresses being available to other processes leads to a flush-and-reload side-ch|libgcrypt|1.8.5-6.el8||
-|MEDIUM|[CVE-2021-40528](https://nvd.nist.gov/vuln/detail/CVE-2021-40528)|libgcrypt: ElGamal implementation allows plaintext recovery|libgcrypt|1.8.5-6.el8|1.8.5-7.el8_6|
+|MEDIUM|[CVE-2021-40528](https://nvd.nist.gov/vuln/detail/CVE-2021-40528)|ElGamal implementation allows plaintext recovery|libgcrypt|1.8.5-6.el8|1.8.5-7.el8_6|
 |MEDIUM|[CVE-2019-2201](https://nvd.nist.gov/vuln/detail/CVE-2019-2201)|libjpeg-turbo: several integer overflows and subsequent segfaults when attempting to compress/decomp|libjpeg-turbo|1.5.3-12.el8||
 |MEDIUM|[CVE-2020-13790](https://nvd.nist.gov/vuln/detail/CVE-2020-13790)|libjpeg-turbo: heap-based buffer over-read in get_rgb_row() in rdppm.c|libjpeg-turbo|1.5.3-12.el8||
 |MEDIUM|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|libmount|2.32.1-28.el8||
@@ -400,4 +401,4 @@
 |LOW|[CVE-2021-3644](https://nvd.nist.gov/vuln/detail/CVE-2021-3644)|wildfly-core: Invalid Sensitivity Classification of Vault Expression|org.wildfly.core:wildfly-server|15.0.1.Final|16.0.1.Final, 17.0.0.Beta3|
 |UNKNOWN|[GHSA-h376-j262-vhq6](https://nvd.nist.gov/vuln/detail/GHSA-h376-j262-vhq6)|Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')|com.h2database:h2|1.4.197|2.0.206|
 ***
-Date: 2023-05-29
+Date: 2023-05-30
