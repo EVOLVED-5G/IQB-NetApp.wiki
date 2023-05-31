@@ -8,8 +8,8 @@
 |---|---|
 | CRITICAL | 20 |
 | HIGH | 239 |
-| MEDIUM | 252 |
-| LOW | 648 |
+| MEDIUM | 269 |
+| LOW | 658 |
 
 ***
 
@@ -291,6 +291,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -302,6 +303,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick-6-common|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|imagemagick-6-common|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick-6-common|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -313,6 +315,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2020-36130](https://nvd.nist.gov/vuln/detail/CVE-2020-36130)|AOM v2.0.1 was discovered to contain a NULL pointer dereference via th ...|libaom0|1.0.0.errata1-3||
 |MEDIUM|[CVE-2020-36135](https://nvd.nist.gov/vuln/detail/CVE-2020-36135)|AOM v2.0.1 was discovered to contain a NULL pointer dereference via th ...|libaom0|1.0.0.errata1-3||
 |MEDIUM|[CVE-2021-3658](https://nvd.nist.gov/vuln/detail/CVE-2021-3658)|bluez: adapter incorrectly restores Discoverable state after powered down|libbluetooth-dev|5.55-3.1||
@@ -338,6 +341,7 @@
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg-dev|1:2.0.6-4||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo|1:2.0.6-4||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo-dev|1:2.0.6-4||
+|MEDIUM|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -349,6 +353,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -360,6 +365,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -371,6 +377,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -382,6 +389,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -393,6 +401,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -404,6 +413,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickcore-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -415,6 +425,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -426,6 +437,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -437,6 +449,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -448,6 +461,7 @@
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-1906](https://nvd.nist.gov/vuln/detail/CVE-2023-1906)|heap-based buffer overflow in ImportMultiSpectralQuantum() in MagickCore/quantum-import.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickwand-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
+|MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-dev|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb-dev|1:10.5.19-0+deb11u2||
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb-dev-compat|1:10.5.19-0+deb11u2||
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb3|1:10.5.19-0+deb11u2||
@@ -457,16 +471,18 @@
 |MEDIUM|[CVE-2022-1122](https://nvd.nist.gov/vuln/detail/CVE-2022-1122)|openjpeg: segmentation fault in opj2_decompress due to uninitialized pointer|libopenjp2-7-dev|2.4.0-3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|libpython3.9-minimal|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython3.9-minimal|3.9.2-1||
-|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.9-minimal|3.9.2-1||
+|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|libpython3.9-minimal|3.9.2-1||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.9-minimal|3.9.2-1||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython3.9-stdlib|3.9.2-1||
-|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
+|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl-dev|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl-dev|1.1.1n-0+deb11u4||
+|MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl-dev|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb11u4||
+|MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-2731](https://nvd.nist.gov/vuln/detail/CVE-2023-2731)|null pointer deference in LZWDecode() in libtiff/tif_lzw.c|libtiff-dev|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30086](https://nvd.nist.gov/vuln/detail/CVE-2023-30086)|Heap buffer overflow in tiffcp() at tiffcp.c|libtiff-dev|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff-dev|4.2.0-1+deb11u4||
@@ -516,13 +532,14 @@
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|mariadb-common|1:10.5.19-0+deb11u2||
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1.1.1n-0+deb11u4||
+|MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9|3.9.2-1||
-|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
+|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9-minimal|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9-minimal|3.9.2-1||
-|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.9-minimal|3.9.2-1||
+|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python3.9-minimal|3.9.2-1||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.9-minimal|3.9.2-1||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.21-1+deb11u1||
 |MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
@@ -795,10 +812,20 @@
 |LOW|[CVE-2022-31782](https://nvd.nist.gov/vuln/detail/CVE-2022-31782)|ftbench.c in FreeType Demo Programs through 2.12.1 has a heap-based bu ...|libfreetype6-dev|2.10.4+dfsg-1+deb11u1||
 |LOW|[CVE-2018-6829](https://nvd.nist.gov/vuln/detail/CVE-2018-6829)|libgcrypt: ElGamal implementation doesn't have semantic security due to incorrectly encoded plaintex|libgcrypt20|1.8.7-6||
 |LOW|[CVE-2012-0039](https://nvd.nist.gov/vuln/detail/CVE-2012-0039)|glib2: hash table collisions CPU usage DoS|libglib2.0-0|2.66.8-1||
+|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|DoS caused by handling a malicious text-form variant|libglib2.0-0|2.66.8-1||
+|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|DoS caused by malicious serialised variant|libglib2.0-0|2.66.8-1||
 |LOW|[CVE-2012-0039](https://nvd.nist.gov/vuln/detail/CVE-2012-0039)|glib2: hash table collisions CPU usage DoS|libglib2.0-bin|2.66.8-1||
+|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|DoS caused by handling a malicious text-form variant|libglib2.0-bin|2.66.8-1||
+|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|DoS caused by malicious serialised variant|libglib2.0-bin|2.66.8-1||
 |LOW|[CVE-2012-0039](https://nvd.nist.gov/vuln/detail/CVE-2012-0039)|glib2: hash table collisions CPU usage DoS|libglib2.0-data|2.66.8-1||
+|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|DoS caused by handling a malicious text-form variant|libglib2.0-data|2.66.8-1||
+|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|DoS caused by malicious serialised variant|libglib2.0-data|2.66.8-1||
 |LOW|[CVE-2012-0039](https://nvd.nist.gov/vuln/detail/CVE-2012-0039)|glib2: hash table collisions CPU usage DoS|libglib2.0-dev|2.66.8-1||
+|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|DoS caused by handling a malicious text-form variant|libglib2.0-dev|2.66.8-1||
+|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|DoS caused by malicious serialised variant|libglib2.0-dev|2.66.8-1||
 |LOW|[CVE-2012-0039](https://nvd.nist.gov/vuln/detail/CVE-2012-0039)|glib2: hash table collisions CPU usage DoS|libglib2.0-dev-bin|2.66.8-1||
+|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|DoS caused by handling a malicious text-form variant|libglib2.0-dev-bin|2.66.8-1||
+|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|DoS caused by malicious serialised variant|libglib2.0-dev-bin|2.66.8-1||
 |LOW|[CVE-2011-3389](https://nvd.nist.gov/vuln/detail/CVE-2011-3389)|HTTPS: block-wise chosen-plaintext attack against SSL/TLS (BEAST)|libgnutls30|3.7.1-5+deb11u3||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssapi-krb5-2|1.18.3-6+deb11u3||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssrpc4|1.18.3-6+deb11u3||
@@ -1177,4 +1204,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
 |LOW|[CVE-2023-23934](https://nvd.nist.gov/vuln/detail/CVE-2023-23934)|cookie prefixed with = can shadow unprefixed cookie|Werkzeug|2.2.2|2.2.3|
 ***
-Date: 2023-05-30
+Date: 2023-05-31

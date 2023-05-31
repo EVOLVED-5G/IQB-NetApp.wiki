@@ -9,7 +9,7 @@
 | CRITICAL | 19 |
 | HIGH | 72 |
 | MEDIUM | 216 |
-| LOW | 74 |
+| LOW | 76 |
 | UNKNOWN | 1 |
 
 ***
@@ -43,13 +43,13 @@
 |HIGH|[CVE-2022-25236](https://nvd.nist.gov/vuln/detail/CVE-2022-25236)|prefix]" attribute values can lead to arbitrary code execution|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
 |HIGH|[CVE-2022-25315](https://nvd.nist.gov/vuln/detail/CVE-2022-25315)|Integer overflow in storeRawNames()|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|a use-after-free in the doContent function in xmlparse.c|expat|2.2.5-4.el8|2.2.5-8.el8_6.3|
-|HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|gzip: arbitrary-file-write vulnerability|gzip|1.9-12.el8|1.9-13.el8_5|
+|HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|arbitrary-file-write vulnerability|gzip|1.9-12.el8|1.9-13.el8_5|
 |HIGH|[CVE-2022-21476](https://nvd.nist.gov/vuln/detail/CVE-2022-21476)|OpenJDK: Defective secure validation in Apache Santuario (Libraries, 8278008)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
 |HIGH|[CVE-2022-34169](https://nvd.nist.gov/vuln/detail/CVE-2022-34169)|OpenJDK: integer truncation issue in Xalan-J (JAXP, 8285407)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.16.0.8-1.el8_6|
 |HIGH|[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)|improper connection handling during TLS handshake (8294474)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
 |HIGH|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|krb5-libs|1.18.2-14.el8|1.18.2-22.el8_7|
 |HIGH|[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)|libksba: integer overflow may lead to remote code execution|libksba|1.3.5-7.el8|1.3.5-8.el8_6|
-|HIGH|[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)|libksba: integer overflow to code execution|libksba|1.3.5-7.el8|1.3.5-9.el8_7|
+|HIGH|[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)|integer overflow to code execution|libksba|1.3.5-7.el8|1.3.5-9.el8_7|
 |HIGH|[CVE-2023-0767](https://nvd.nist.gov/vuln/detail/CVE-2023-0767)|nss: Arbitrary memory write via PKCS 12|nss|3.67.0-6.el8_4|3.79.0-11.el8_7|
 |HIGH|[CVE-2023-0767](https://nvd.nist.gov/vuln/detail/CVE-2023-0767)|nss: Arbitrary memory write via PKCS 12|nss-softokn|3.67.0-6.el8_4|3.79.0-11.el8_7|
 |HIGH|[CVE-2023-0767](https://nvd.nist.gov/vuln/detail/CVE-2023-0767)|nss: Arbitrary memory write via PKCS 12|nss-softokn-freebl|3.67.0-6.el8_4|3.79.0-11.el8_7|
@@ -60,7 +60,7 @@
 |HIGH|[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)|openssl: Infinite loop in BN_mod_sqrt() reachable when parsing certificates|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-6.el8_5|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
 |HIGH|[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)|systemd-resolved: use-after-free when dealing with DnsStream in resolved-dns-stream.c|systemd-libs|239-51.el8|239-58.el8_6.4|
-|HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|gzip: arbitrary-file-write vulnerability|xz-libs|5.2.4-3.el8|5.2.4-4.el8_6|
+|HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|arbitrary-file-write vulnerability|xz-libs|5.2.4-3.el8|5.2.4-4.el8_6|
 |HIGH|[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)|A flaw found in zlib when compressing (not decompressing) certain inputs|zlib|1.2.11-17.el8|1.2.11-18.el8_5|
 |HIGH|[CVE-2020-36518](https://nvd.nist.gov/vuln/detail/CVE-2020-36518)|denial of service via a large depth of nested objects|com.fasterxml.jackson.core:jackson-databind|2.12.1|2.12.6.1, 2.13.2.1|
 |HIGH|[CVE-2020-36518](https://nvd.nist.gov/vuln/detail/CVE-2020-36518)|denial of service via a large depth of nested objects|com.fasterxml.jackson.core:jackson-databind|2.12.1|2.12.6.1, 2.13.2.1|
@@ -114,9 +114,9 @@
 |MEDIUM|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
-|MEDIUM|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|curl: TLS and SSH connection too eager reuse|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
+|MEDIUM|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|TLS and SSH connection too eager reuse|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|curl|7.61.1-22.el8|7.61.1-22.el8_6.4|
-|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|curl|7.61.1-22.el8|7.61.1-22.el8_6.4|
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|FTP-KRB bad message verification|curl|7.61.1-22.el8|7.61.1-22.el8_6.4|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|curl|7.61.1-22.el8|7.61.1-25.el8_7.3|
 |MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|curl|7.61.1-22.el8|7.61.1-30.el8_8.2|
 |MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|curl|7.61.1-22.el8||
@@ -196,9 +196,9 @@
 |MEDIUM|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.3|
-|MEDIUM|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|curl: TLS and SSH connection too eager reuse|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.3|
+|MEDIUM|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|TLS and SSH connection too eager reuse|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.4|
-|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.4|
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|FTP-KRB bad message verification|libcurl|7.61.1-22.el8|7.61.1-22.el8_6.4|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|libcurl|7.61.1-22.el8|7.61.1-25.el8_7.3|
 |MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|libcurl|7.61.1-22.el8|7.61.1-30.el8_8.2|
 |MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|libcurl|7.61.1-22.el8||
@@ -231,15 +231,15 @@
 |MEDIUM|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-libs|6.1-9.20180224.el8||
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-libs|6.1-9.20180224.el8||
 |MEDIUM|[CVE-2021-3712](https://nvd.nist.gov/vuln/detail/CVE-2021-3712)|openssl: Read buffer overruns processing ASN.1 strings|openssl|1:1.1.1k-4.el8|1:1.1.1k-5.el8_5|
-|MEDIUM|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|openssl: c_rehash script allows command injection|openssl|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
+|MEDIUM|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|c_rehash script allows command injection|openssl|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|the c_rehash script allows command injection|openssl|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
 |MEDIUM|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|openssl|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
 |MEDIUM|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|openssl|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
 |MEDIUM|[CVE-2021-3712](https://nvd.nist.gov/vuln/detail/CVE-2021-3712)|openssl: Read buffer overruns processing ASN.1 strings|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-5.el8_5|
-|MEDIUM|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|openssl: c_rehash script allows command injection|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
+|MEDIUM|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|c_rehash script allows command injection|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|the c_rehash script allows command injection|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-7.el8_6|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
 |MEDIUM|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
@@ -248,14 +248,14 @@
 |MEDIUM|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python: mailcap: findmatch() function does not sanitize the second argument|platform-python|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2020-10735](https://nvd.nist.gov/vuln/detail/CVE-2020-10735)|int() type in PyLong_FromString() does not limit amount of digits converting text to int leading to |platform-python|3.6.8-41.el8|3.6.8-48.el8_7.1|
 |MEDIUM|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|platform-python|3.6.8-41.el8|3.6.8-48.el8_7.1|
-|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|platform-python|3.6.8-41.el8|3.6.8-45.el8|
+|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|platform-python|3.6.8-41.el8|3.6.8-45.el8|
 |MEDIUM|[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)|python: urllib.parse does not sanitize URLs containing ASCII newline and tabs|platform-python|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|CPU denial of service via inefficient IDNA decoder|platform-python|3.6.8-41.el8|3.6.8-48.el8_7.1|
 |MEDIUM|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|platform-python-setuptools|39.2.0-6.el8|39.2.0-6.el8_7.1|
 |MEDIUM|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python: mailcap: findmatch() function does not sanitize the second argument|python3-libs|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2020-10735](https://nvd.nist.gov/vuln/detail/CVE-2020-10735)|int() type in PyLong_FromString() does not limit amount of digits converting text to int leading to |python3-libs|3.6.8-41.el8|3.6.8-48.el8_7.1|
 |MEDIUM|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3-libs|3.6.8-41.el8|3.6.8-48.el8_7.1|
-|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3-libs|3.6.8-41.el8|3.6.8-45.el8|
+|MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python3-libs|3.6.8-41.el8|3.6.8-45.el8|
 |MEDIUM|[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)|python: urllib.parse does not sanitize URLs containing ASCII newline and tabs|python3-libs|3.6.8-41.el8|3.6.8-47.el8_6|
 |MEDIUM|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|CPU denial of service via inefficient IDNA decoder|python3-libs|3.6.8-41.el8|3.6.8-48.el8_7.1|
 |MEDIUM|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|python3-setuptools-wheel|39.2.0-6.el8|39.2.0-6.el8_7.1|
@@ -380,9 +380,11 @@
 |LOW|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1:1.1.1k-4.el8||
 |LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1:1.1.1k-4.el8||
 |LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1:1.1.1k-4.el8||
+|LOW|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl|1:1.1.1k-4.el8||
 |LOW|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl-libs|1:1.1.1k-4.el8||
 |LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl-libs|1:1.1.1k-4.el8||
 |LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl-libs|1:1.1.1k-4.el8||
+|LOW|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl-libs|1:1.1.1k-4.el8||
 |LOW|[CVE-2021-3737](https://nvd.nist.gov/vuln/detail/CVE-2021-3737)|HTTP client possible infinite loop on a 100 Continue response|platform-python|3.6.8-41.el8|3.6.8-45.el8|
 |LOW|[CVE-2018-20225](https://nvd.nist.gov/vuln/detail/CVE-2018-20225)|python-pip: when --extra-index-url option is used and package does not already exist in the public i|platform-python-pip|9.0.3-20.el8||
 |LOW|[CVE-2021-3737](https://nvd.nist.gov/vuln/detail/CVE-2021-3737)|HTTP client possible infinite loop on a 100 Continue response|python3-libs|3.6.8-41.el8|3.6.8-45.el8|
@@ -401,4 +403,4 @@
 |LOW|[CVE-2021-3644](https://nvd.nist.gov/vuln/detail/CVE-2021-3644)|wildfly-core: Invalid Sensitivity Classification of Vault Expression|org.wildfly.core:wildfly-server|15.0.1.Final|16.0.1.Final, 17.0.0.Beta3|
 |UNKNOWN|[GHSA-h376-j262-vhq6](https://nvd.nist.gov/vuln/detail/GHSA-h376-j262-vhq6)|Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')|com.h2database:h2|1.4.197|2.0.206|
 ***
-Date: 2023-05-30
+Date: 2023-05-31
