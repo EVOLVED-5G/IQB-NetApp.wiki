@@ -47,8 +47,8 @@
 |HIGH|[CVE-2022-21476](https://nvd.nist.gov/vuln/detail/CVE-2022-21476)|OpenJDK: Defective secure validation in Apache Santuario (Libraries, 8278008)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.15.0.9-2.el8_5|
 |HIGH|[CVE-2022-34169](https://nvd.nist.gov/vuln/detail/CVE-2022-34169)|OpenJDK: integer truncation issue in Xalan-J (JAXP, 8285407)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.16.0.8-1.el8_6|
 |HIGH|[CVE-2023-21930](https://nvd.nist.gov/vuln/detail/CVE-2023-21930)|improper connection handling during TLS handshake (8294474)|java-11-openjdk-headless|1:11.0.13.0.8-3.el8_5|1:11.0.19.0.7-1.el8_7|
-|HIGH|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|krb5-libs|1.18.2-14.el8|1.18.2-22.el8_7|
-|HIGH|[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)|libksba: integer overflow may lead to remote code execution|libksba|1.3.5-7.el8|1.3.5-8.el8_6|
+|HIGH|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|krb5-libs|1.18.2-14.el8|1.18.2-22.el8_7|
+|HIGH|[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)|integer overflow may lead to remote code execution|libksba|1.3.5-7.el8|1.3.5-8.el8_6|
 |HIGH|[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)|integer overflow to code execution|libksba|1.3.5-7.el8|1.3.5-9.el8_7|
 |HIGH|[CVE-2023-0767](https://nvd.nist.gov/vuln/detail/CVE-2023-0767)|nss: Arbitrary memory write via PKCS 12|nss|3.67.0-6.el8_4|3.79.0-11.el8_7|
 |HIGH|[CVE-2023-0767](https://nvd.nist.gov/vuln/detail/CVE-2023-0767)|nss: Arbitrary memory write via PKCS 12|nss-softokn|3.67.0-6.el8_4|3.79.0-11.el8_7|
@@ -403,4 +403,4 @@
 |LOW|[CVE-2021-3644](https://nvd.nist.gov/vuln/detail/CVE-2021-3644)|wildfly-core: Invalid Sensitivity Classification of Vault Expression|org.wildfly.core:wildfly-server|15.0.1.Final|16.0.1.Final, 17.0.0.Beta3|
 |UNKNOWN|[GHSA-h376-j262-vhq6](https://nvd.nist.gov/vuln/detail/GHSA-h376-j262-vhq6)|Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')|com.h2database:h2|1.4.197|2.0.206|
 ***
-Date: 2023-05-31
+Date: 2023-06-01
