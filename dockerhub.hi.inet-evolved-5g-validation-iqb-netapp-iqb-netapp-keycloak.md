@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 19 |
-| HIGH | 72 |
-| MEDIUM | 216 |
-| LOW | 81 |
+| HIGH | 74 |
+| MEDIUM | 221 |
+| LOW | 79 |
 | UNKNOWN | 1 |
 
 ***
@@ -59,6 +59,8 @@
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
 |HIGH|[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)|openssl: Infinite loop in BN_mod_sqrt() reachable when parsing certificates|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-6.el8_5|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl-libs|1:1.1.1k-4.el8|1:1.1.1k-9.el8_7|
+|HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|platform-python|3.6.8-41.el8|3.6.8-51.el8_8.1|
+|HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3-libs|3.6.8-41.el8|3.6.8-51.el8_8.1|
 |HIGH|[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)|systemd-resolved: use-after-free when dealing with DnsStream in resolved-dns-stream.c|systemd-libs|239-51.el8|239-58.el8_6.4|
 |HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|arbitrary-file-write vulnerability|xz-libs|5.2.4-3.el8|5.2.4-4.el8_6|
 |HIGH|[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)|A flaw found in zlib when compressing (not decompressing) certain inputs|zlib|1.2.11-17.el8|1.2.11-18.el8_5|
@@ -94,7 +96,7 @@
 |HIGH|[CVE-2020-13949](https://nvd.nist.gov/vuln/detail/CVE-2020-13949)|libthrift: potential DoS when processing untrusted payloads|org.apache.thrift:libthrift|0.13.0|0.14.0|
 |HIGH|[CVE-2022-40149](https://nvd.nist.gov/vuln/detail/CVE-2022-40149)|parser crash by stackoverflow|org.codehaus.jettison:jettison|1.4.0||
 |HIGH|[CVE-2022-40150](https://nvd.nist.gov/vuln/detail/CVE-2022-40150)|memory exhaustion via user-supplied XML or JSON data|org.codehaus.jettison:jettison|1.4.0||
-|HIGH|[CVE-2022-45685](https://nvd.nist.gov/vuln/detail/CVE-2022-45685)|A stack overflow in Jettison before v1.5.2 allows attackers to cause a ...|org.codehaus.jettison:jettison|1.4.0|1.5.2|
+|HIGH|[CVE-2022-45685](https://nvd.nist.gov/vuln/detail/CVE-2022-45685)|stack overflow in JSONObject() allows attackers to cause a Denial of Service (DoS) via crafted JSON |org.codehaus.jettison:jettison|1.4.0|1.5.2|
 |HIGH|[CVE-2022-45693](https://nvd.nist.gov/vuln/detail/CVE-2022-45693)|If the value in map is the map's self, the new new JSONObject(map) cause StackOverflowError which ma|org.codehaus.jettison:jettison|1.4.0|1.5.2|
 |HIGH|[CVE-2023-1436](https://nvd.nist.gov/vuln/detail/CVE-2023-1436)|Uncontrolled Recursion in JSONArray|org.codehaus.jettison:jettison|1.4.0|1.5.4|
 |HIGH|[CVE-2021-37714](https://nvd.nist.gov/vuln/detail/CVE-2021-37714)|jsoup: Crafted input may cause the jsoup HTML and XML parser to get stuck|org.jsoup:jsoup|1.8.3|1.14.2|
@@ -111,6 +113,7 @@
 |HIGH|[CVE-2022-25857](https://nvd.nist.gov/vuln/detail/CVE-2022-25857)|Denial of Service due to missing nested depth limitation for collections|org.yaml:snakeyaml|1.26|1.31|
 |MEDIUM|[CVE-2021-3468](https://nvd.nist.gov/vuln/detail/CVE-2021-3468)|avahi: Local DoS by event-busy-loop from writing long lines to /run/avahi-daemon/socket|avahi-libs|0.7-20.el8||
 |MEDIUM|[CVE-2023-1981](https://nvd.nist.gov/vuln/detail/CVE-2023-1981)|avahi-daemon can be crashed via DBus|avahi-libs|0.7-20.el8||
+|MEDIUM|[CVE-2023-32324](https://nvd.nist.gov/vuln/detail/CVE-2023-32324)|heap buffer overflow may lead to DoS|cups-libs|1:2.2.6-40.el8||
 |MEDIUM|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|curl|7.61.1-22.el8|7.61.1-22.el8_6.3|
@@ -124,6 +127,7 @@
 |MEDIUM|[CVE-2022-42010](https://nvd.nist.gov/vuln/detail/CVE-2022-42010)|dbus-daemon crashes when receiving message with incorrectly nested parentheses and curly brackets|dbus-libs|1:1.12.8-14.el8|1:1.12.8-23.el8_7.1|
 |MEDIUM|[CVE-2022-42011](https://nvd.nist.gov/vuln/detail/CVE-2022-42011)|dbus-daemon can be crashed by messages with array length inconsistent with element type|dbus-libs|1:1.12.8-14.el8|1:1.12.8-23.el8_7.1|
 |MEDIUM|[CVE-2022-42012](https://nvd.nist.gov/vuln/detail/CVE-2022-42012)|`_dbus_marshal_byteswap` doesn't process fds in messages with "foreign" endianness correctly|dbus-libs|1:1.12.8-14.el8|1:1.12.8-23.el8_7.1|
+|MEDIUM|[CVE-2023-34969](https://nvd.nist.gov/vuln/detail/CVE-2023-34969)|assertion failure when a monitor is active and a message from the driver cannot be delivered|dbus-libs|1:1.12.8-14.el8||
 |MEDIUM|[CVE-2021-45960](https://nvd.nist.gov/vuln/detail/CVE-2021-45960)|Large number of prefixed XML attributes on a single tag can crash libexpat|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
 |MEDIUM|[CVE-2021-46143](https://nvd.nist.gov/vuln/detail/CVE-2021-46143)|Integer overflow in doProlog in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
 |MEDIUM|[CVE-2022-22822](https://nvd.nist.gov/vuln/detail/CVE-2022-22822)|Integer overflow in addBinding in xmlparse.c|expat|2.2.5-4.el8|2.2.5-4.el8_5.3|
@@ -277,6 +281,8 @@
 |MEDIUM|[CVE-2005-2541](https://nvd.nist.gov/vuln/detail/CVE-2005-2541)|tar: does not properly warn the user when extracting setuid or setgid files|tar|2:1.30-5.el8||
 |MEDIUM|[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)|heap buffer overflow at from_header() in list.c via specially crafted checksum|tar|2:1.30-5.el8|2:1.30-6.el8_7.1|
 |MEDIUM|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib|1.2.11-17.el8|1.2.11-19.el8_6|
+|MEDIUM|[CVE-2023-2976](https://nvd.nist.gov/vuln/detail/CVE-2023-2976)|Guava vulnerable to insecure use of temporary directory|com.google.guava:guava|30.1-jre|32.0.0|
+|MEDIUM|[CVE-2023-2976](https://nvd.nist.gov/vuln/detail/CVE-2023-2976)|Guava vulnerable to insecure use of temporary directory|com.google.guava:guava|30.1-jre|32.0.0|
 |MEDIUM|[CVE-2018-20200](https://nvd.nist.gov/vuln/detail/CVE-2018-20200)|okhttp: certificate pinning bypass|com.squareup.okhttp3:okhttp|3.9.0|3.12.1|
 |MEDIUM|[CVE-2021-29425](https://nvd.nist.gov/vuln/detail/CVE-2021-29425)|apache-commons-io: Limited path traversal in Apache Commons IO 2.2 to 2.6|commons-io:commons-io|2.5|2.7|
 |MEDIUM|[CVE-2022-24823](https://nvd.nist.gov/vuln/detail/CVE-2022-24823)|world readable temporary file containing sensitive data|io.netty:netty-all|4.1.63.Final|4.1.77.Final|
@@ -307,6 +313,7 @@
 |MEDIUM|[CVE-2022-1274](https://nvd.nist.gov/vuln/detail/CVE-2022-1274)|keycloak: HTML injection in execute-actions-email Admin REST API|org.keycloak:keycloak-core|15.0.2|20.0.5|
 |MEDIUM|[CVE-2022-1466](https://nvd.nist.gov/vuln/detail/CVE-2022-1466)|keycloak: Improper authorization for master realm|org.keycloak:keycloak-core|15.0.2|17.0.1|
 |MEDIUM|[CVE-2023-0105](https://nvd.nist.gov/vuln/detail/CVE-2023-0105)|keycloak: impersonation and lockout possible through incorrect handling of email trust|org.keycloak:keycloak-core|15.0.2||
+|MEDIUM|[CVE-2023-1664](https://nvd.nist.gov/vuln/detail/CVE-2023-1664)|Untrusted Certificate Validation|org.keycloak:keycloak-core|15.0.2||
 |MEDIUM|[GHSA-755v-r4x4-qf7m](https://nvd.nist.gov/vuln/detail/GHSA-755v-r4x4-qf7m)|Stored Cross-Site Scripting (XSS) in Keycloak via groups dropdown|org.keycloak:keycloak-core|15.0.2|20.0.0|
 |MEDIUM|[CVE-2021-3827](https://nvd.nist.gov/vuln/detail/CVE-2021-3827)|keycloak-server-spi-private: ECP SAML binding bypasses authentication flows|org.keycloak:keycloak-saml-core|15.0.2|18.0.0|
 |MEDIUM|[CVE-2022-1466](https://nvd.nist.gov/vuln/detail/CVE-2022-1466)|keycloak: Improper authorization for master realm|org.keycloak:keycloak-saml-core-public|15.0.2|17.0.1|
@@ -337,7 +344,6 @@
 |LOW|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|glib2|2.56.4-156.el8||
 |LOW|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|glib2|2.56.4-156.el8||
 |LOW|[CVE-2023-32636](https://nvd.nist.gov/vuln/detail/CVE-2023-32636)|Timeout in fuzz_variant_text|glib2|2.56.4-156.el8||
-|LOW|[CVE-2023-32643](https://nvd.nist.gov/vuln/detail/CVE-2023-32643)|Heap-buffer-overflow in g_variant_serialised_get_child|glib2|2.56.4-156.el8||
 |LOW|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|glib2|2.56.4-156.el8||
 |LOW|[CVE-2021-43618](https://nvd.nist.gov/vuln/detail/CVE-2021-43618)|Integer overflow and resultant buffer overflow via crafted input|gmp|1:6.1.2-10.el8||
 |LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg2|2.2.20-2.el8||
@@ -403,9 +409,8 @@
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|2:1.30-5.el8||
 |LOW|[CVE-2022-2256](https://nvd.nist.gov/vuln/detail/CVE-2022-2256)|keycloak: improper input validation permits script injection|org.keycloak:keycloak-core|15.0.2||
 |LOW|[CVE-2023-0091](https://nvd.nist.gov/vuln/detail/CVE-2023-0091)|keycloak: Client Registration endpoint does not check token revocation|org.keycloak:keycloak-core|15.0.2|20.0.3|
-|LOW|[CVE-2023-1664](https://nvd.nist.gov/vuln/detail/CVE-2023-1664)|Untrusted Certificate Validation|org.keycloak:keycloak-core|15.0.2||
 |LOW|[GHSA-mwm4-5qwr-g9pf](https://nvd.nist.gov/vuln/detail/GHSA-mwm4-5qwr-g9pf)|Keycloak is vulnerable to IDN homograph attack|org.keycloak:keycloak-services|15.0.2|18.0.0|
 |LOW|[CVE-2021-3644](https://nvd.nist.gov/vuln/detail/CVE-2021-3644)|wildfly-core: Invalid Sensitivity Classification of Vault Expression|org.wildfly.core:wildfly-server|15.0.1.Final|16.0.1.Final, 17.0.0.Beta3|
 |UNKNOWN|[GHSA-h376-j262-vhq6](https://nvd.nist.gov/vuln/detail/GHSA-h376-j262-vhq6)|Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')|com.h2database:h2|1.4.197|2.0.206|
 ***
-Date: 2023-06-06
+Date: 2023-06-17
