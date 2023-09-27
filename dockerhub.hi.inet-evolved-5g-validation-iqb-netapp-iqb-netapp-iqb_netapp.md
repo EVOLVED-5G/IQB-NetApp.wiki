@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 3 |
 | HIGH | 64 |
-| MEDIUM | 219 |
+| MEDIUM | 220 |
 | LOW | 495 |
 | UNKNOWN | 1 |
 
@@ -289,6 +289,7 @@
 |MEDIUM|[CVE-2023-4010](https://nvd.nist.gov/vuln/detail/CVE-2023-4010)|malformed USB descriptor leads to infinite loop in usb_giveback_urb()|linux-libc-dev|6.1.52-1||
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.52-1||
 |MEDIUM|[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)|integer overflow in igmpv3_newpack leading to exploitable memory access|linux-libc-dev|6.1.52-1||
+|MEDIUM|[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)|wild pointer access in rsvp_classify()|linux-libc-dev|6.1.52-1||
 |MEDIUM|[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)|Possible DOS from guest to host invringh_kiov_advance in vhost driver at drivers/vhost/vringh.c|linux-libc-dev|6.1.52-1||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
@@ -799,6 +800,6 @@
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
 |LOW|[GHSA-v8gr-m533-ghj9](https://nvd.nist.gov/vuln/detail/GHSA-v8gr-m533-ghj9)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.4|
-|UNKNOWN|[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)|[wild pointer access in rsvp classifer in the Linux kernel]|linux-libc-dev|6.1.52-1||
+|UNKNOWN|[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)|A use-after-free vulnerability in the Linux kernel's netfilter: nf_tab ...|linux-libc-dev|6.1.52-1||
 ***
-Date: 2023-09-26
+Date: 2023-09-27
