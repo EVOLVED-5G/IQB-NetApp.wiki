@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 52 |
-| MEDIUM | 198 |
-| LOW | 489 |
+| HIGH | 57 |
+| MEDIUM | 201 |
+| LOW | 493 |
 | UNKNOWN | 1 |
 
 ***
@@ -72,7 +72,12 @@
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|python3.11|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|python3.11-minimal|3.11.2-6||
+|HIGH|[CVE-2023-30861](https://nvd.nist.gov/vuln/detail/CVE-2023-30861)|Cookie header|Flask|2.2.2|2.3.2, 2.2.5|
+|HIGH|[CVE-2023-25577](https://nvd.nist.gov/vuln/detail/CVE-2023-25577)|high resource usage when parsing multipart form data with many fields|Werkzeug|2.2.2|2.2.3|
+|HIGH|[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)|Removal of e-Tugra root certificate|certifi|2021.10.8|2023.7.22|
+|HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|setuptools|58.1.0|65.5.1|
+|HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|cpp-12|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|g++-12|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|gcc-12|12.2.0-14||
@@ -271,6 +276,9 @@
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|TLS handshake bypass|python3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|authorization header disclosure on redirect|wget|1.21.3-1+b2||
+|MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|untrusted root certificates|certifi|2021.10.8|2022.12.07|
+|MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
+|MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.6.1||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils|2.40-2||
 |LOW|[CVE-2018-18483](https://nvd.nist.gov/vuln/detail/CVE-2018-18483)|binutils: Integer overflow in cplus-dem.c:get_count() allows for denial of service|binutils|2.40-2||
@@ -760,6 +768,10 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
+|LOW|[CVE-2023-23934](https://nvd.nist.gov/vuln/detail/CVE-2023-23934)|cookie prefixed with = can shadow unprefixed cookie|Werkzeug|2.2.2|2.2.3|
+|LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
+|LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
+|LOW|[GHSA-v8gr-m533-ghj9](https://nvd.nist.gov/vuln/detail/GHSA-v8gr-m533-ghj9)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.4|
 |UNKNOWN|[CVE-2023-34324](https://nvd.nist.gov/vuln/detail/CVE-2023-34324)|[linux/xen: Possible deadlock in Linux kernel event handling]|linux-libc-dev|6.1.55-1||
 ***
 Date: 2023-10-24
