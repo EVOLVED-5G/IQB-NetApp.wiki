@@ -7,10 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 57 |
-| MEDIUM | 201 |
-| LOW | 493 |
-| UNKNOWN | 1 |
+| HIGH | 54 |
+| MEDIUM | 204 |
+| LOW | 489 |
 
 ***
 
@@ -45,7 +44,7 @@
 |HIGH|[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)|Multiple HTTP/2 enabled web servers are vulnerable to a DDoS attack (Rapid Reset Attack)|libnghttp2-14|1.52.0-1||
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7|2.5.0-2||
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7-dev|2.5.0-2||
-|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|libperl5.36|5.36.0-7||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|libperl5.36|5.36.0-7||
 |HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|extension script @substitutions@ within quoting allow SQL injection|libpq-dev|15.3-0+deb12u1||
 |HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|extension script @substitutions@ within quoting allow SQL injection|libpq5|15.3-0+deb12u1||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.11-minimal|3.11.2-6||
@@ -61,23 +60,20 @@
 |HIGH|[CVE-2023-3397](https://nvd.nist.gov/vuln/detail/CVE-2023-3397)|slab-use-after-free Write in txEnd due to race condition|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-3640](https://nvd.nist.gov/vuln/detail/CVE-2023-3640)|a per-cpu entry area leak was identified through the init_cea_offsets function when prefetchnta and |linux-libc-dev|6.1.55-1||
-|HIGH|[CVE-2023-4610](https://nvd.nist.gov/vuln/detail/CVE-2023-4610)|slab-use-after-free Read in radix_tree_lookup while fuzzing Linux kernel 6.4-rc6 with syzkaller.|linux-libc-dev|6.1.55-1||
+|HIGH|[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)|SEV-ES local priv escalation|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)|[x86: KVM: SVM: always update the x2avic msr interception]|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)|use after free in nvmet_tcp_free_crypto in NVMe|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)|use-after-free vulnerability in the smb client component|linux-libc-dev|6.1.55-1||
-|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
-|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
-|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
+|HIGH|[CVE-2023-5633](https://nvd.nist.gov/vuln/detail/CVE-2023-5633)|reference count issue leads to use-after-free in surface handling|linux-libc-dev|6.1.55-1||
+|HIGH|[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)|A heap out-of-bounds write|linux-libc-dev|6.1.55-1||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.11|3.11.2-6||
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|python3.11|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|python3.11-minimal|3.11.2-6||
-|HIGH|[CVE-2023-30861](https://nvd.nist.gov/vuln/detail/CVE-2023-30861)|Cookie header|Flask|2.2.2|2.3.2, 2.2.5|
-|HIGH|[CVE-2023-25577](https://nvd.nist.gov/vuln/detail/CVE-2023-25577)|high resource usage when parsing multipart form data with many fields|Werkzeug|2.2.2|2.2.3|
-|HIGH|[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)|Removal of e-Tugra root certificate|certifi|2021.10.8|2023.7.22|
-|HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|setuptools|58.1.0|65.5.1|
-|HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|cpp-12|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|g++-12|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|gcc-12|12.2.0-14||
@@ -213,6 +209,8 @@
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-stdlib|3.11.2-6||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|TLS handshake bypass|libpython3.11-stdlib|3.11.2-6||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libquadmath0|12.2.0-14||
+|MEDIUM|[CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)|Incorrect cipher key and IV length processing|libssl-dev|3.0.11-1~deb12u1|3.0.11-1~deb12u2|
+|MEDIUM|[CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)|Incorrect cipher key and IV length processing|libssl3|3.0.11-1~deb12u1|3.0.11-1~deb12u2|
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libstdc++-12-dev|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libstdc++6|12.2.0-14||
 |MEDIUM|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiff-dev|4.5.0-6||
@@ -262,13 +260,16 @@
 |MEDIUM|[CVE-2023-23005](https://nvd.nist.gov/vuln/detail/CVE-2023-23005)|kernel: incorrect check for error case in the memory_tier_init|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|sleeping function called from an invalid context in gsmld_write|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|race condition between HCIUARTSETPROTO and HCIUARTGETPROTO in hci_uart_tty_ioctl|linux-libc-dev|6.1.55-1||
+|MEDIUM|[CVE-2023-34324](https://nvd.nist.gov/vuln/detail/CVE-2023-34324)|[linux/xen: Possible deadlock in Linux kernel event handling]|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)|out-of-bounds read in read_descriptors|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-37454](https://nvd.nist.gov/vuln/detail/CVE-2023-37454)|use-after-free write in udf_close_lvid|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4010](https://nvd.nist.gov/vuln/detail/CVE-2023-4010)|malformed USB descriptor leads to infinite loop in usb_giveback_urb()|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.55-1||
+|MEDIUM|[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)|NULL pointer dereference vulnerability in io_uring_show_fdinfo|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)|Possible DOS from guest to host invringh_kiov_advance in vhost driver at drivers/vhost/vringh.c|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)|use-after-free due to addition and removal of rules from chain bindings within the same transaction|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
+|MEDIUM|[CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)|Incorrect cipher key and IV length processing|openssl|3.0.11-1~deb12u1|3.0.11-1~deb12u2|
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|passwd|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|procps|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11|3.11.2-6||
@@ -276,9 +277,7 @@
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|TLS handshake bypass|python3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|authorization header disclosure on redirect|wget|1.21.3-1+b2||
-|MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|untrusted root certificates|certifi|2021.10.8|2022.12.07|
-|MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
-|MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
+|MEDIUM|[CVE-2023-5752](https://nvd.nist.gov/vuln/detail/CVE-2023-5752)|When installing a package from a Mercurial VCS URL  (ie "pip install   ...|pip|23.0.1|23.3|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.6.1||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils|2.40-2||
 |LOW|[CVE-2018-18483](https://nvd.nist.gov/vuln/detail/CVE-2018-18483)|binutils: Integer overflow in cplus-dem.c:get_count() allows for denial of service|binutils|2.40-2||
@@ -768,10 +767,5 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
-|LOW|[CVE-2023-23934](https://nvd.nist.gov/vuln/detail/CVE-2023-23934)|cookie prefixed with = can shadow unprefixed cookie|Werkzeug|2.2.2|2.2.3|
-|LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
-|LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
-|LOW|[GHSA-v8gr-m533-ghj9](https://nvd.nist.gov/vuln/detail/GHSA-v8gr-m533-ghj9)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.4|
-|UNKNOWN|[CVE-2023-34324](https://nvd.nist.gov/vuln/detail/CVE-2023-34324)|[linux/xen: Possible deadlock in Linux kernel event handling]|linux-libc-dev|6.1.55-1||
 ***
-Date: 2023-10-24
+Date: 2023-10-31
